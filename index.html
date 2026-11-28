@@ -2,9 +2,19 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Marshwood Wrestling Boosters | South Berwick, Maine</title>
 <meta name="description" content="Marshwood Wrestling Boosters support the Marshwood High School wrestling program in South Berwick, Maine.">
+<script>try{if(sessionStorage.getItem("mwb")!=="1")document.documentElement.classList.add("locked")}catch(e){document.documentElement.classList.add("locked")}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
+html.locked body>header,html.locked body>main,html.locked body>footer{display:none}
+#gate{display:none}html.locked #gate{display:flex;min-height:100vh;align-items:center;justify-content:center;background:var(--maroon);padding:24px}
+#gate form{background:#fff;max-width:420px;width:100%;padding:36px 32px}
+#gate h1{font-size:44px;color:var(--maroon);margin-bottom:10px}
+#gate p{color:var(--mute);margin-bottom:20px}
+#gate input{width:100%;font:inherit;padding:12px 14px;border:2px solid var(--ink);margin-bottom:14px}
+#gate .btn{width:100%;cursor:pointer;background:var(--maroon);border-color:var(--maroon);color:#fff}
+#gate .err{color:#a11;font-size:15px;min-height:22px;margin:-4px 0 8px}
+
 :root{--ink:#1a1326;--paper:#ffffff;--maroon:#4b2582;--maroon-d:#341a5c;--gold:#c9b6f0;--mute:#5b5566;--line:#ddd8e6}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
@@ -112,6 +122,11 @@ td{padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 }
 @media(max-width:480px){.cards{grid-template-columns:1fr}.card{border-left:0!important;border-top:2px solid var(--ink)}.card:first-child{border-top:0}}
 </style></head><body>
+<div id="gate"><form id="gf" autocomplete="off"><h1>Marshwood Wrestling Boosters</h1><p>This site is private for now. Enter the password to continue.</p><label for="pw" class="sr" style="position:absolute;left:-9999px">Password</label><input id="pw" type="password" placeholder="Password" autofocus><div class="err" id="ge" role="alert"></div><button class="btn" type="submit">Enter</button></form></div>
+<script>
+document.getElementById("gf").addEventListener("submit",async function(e){e.preventDefault();var v=document.getElementById("pw").value;var b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(v));var h=Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,"0")}).join("");if(h==="c5f584a17a7c7cbd324ac13f135d631eb10882c66a0a434aa14b0c17e7842158"){try{sessionStorage.setItem("mwb","1")}catch(_){}document.documentElement.classList.remove("locked")}else{document.getElementById("ge").textContent="Incorrect password. Try again."}});
+</script>
+
 <header><div class="wrap"><a class="brand" href="#top">Marshwood <b>Wrestling</b> Boosters</a>
 <nav><a href="#about">About</a><a href="#support">What we fund</a><a href="#history">History</a><a href="#schedule">Schedule</a><a href="#shop">Shop</a><a href="#sponsor">Sponsor</a><a class="keep" href="#contact">Contact</a></nav></div></header>
 
