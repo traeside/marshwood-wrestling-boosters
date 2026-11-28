@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marshwood Wrestling Boosters | South Berwick, Maine</title>
+<meta name="description" content="Marshwood Wrestling Boosters support the Marshwood High School wrestling program in South Berwick, Maine.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14110f;--paper:#f6f1e7;--maroon:#7a1424;--maroon-d:#560c19;--gold:#e0a526;--mute:#6b625a;--line:#ddd3c1}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.6 Barlow,system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3,.disp{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;line-height:.95;letter-spacing:.01em}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:var(--ink);color:var(--paper)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font:800 22px 'Barlow Condensed';text-transform:uppercase;letter-spacing:.04em;text-decoration:none}
+.brand b{color:var(--gold)}
+nav{display:flex;gap:26px}
+nav a{text-decoration:none;font-weight:600;font-size:15px;text-transform:uppercase;letter-spacing:.06em}
+nav a:hover{color:var(--gold)}
+.btn{display:inline-block;background:var(--gold);color:var(--ink);font:700 18px 'Barlow Condensed';text-transform:uppercase;letter-spacing:.08em;padding:14px 28px;text-decoration:none;border:2px solid var(--gold);transition:.15s}
+.btn:hover{background:transparent;color:var(--gold)}
+.btn.o{background:transparent;color:var(--paper);border-color:var(--paper)}
+.btn.o:hover{background:var(--paper);color:var(--ink)}
+.hero{background:var(--maroon);color:var(--paper);position:relative;overflow:hidden;padding:110px 0 100px}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 46px,rgba(0,0,0,.09) 46px 92px)}
+.hero .wrap{position:relative}
+.kick{font:700 17px 'Barlow Condensed';letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+.hero h1{font-size:clamp(64px,13vw,168px);font-weight:800;max-width:9ch}
+.hero h1 span{color:var(--gold)}
+.hero p{max-width:520px;margin:28px 0 36px;font-size:20px;opacity:.92}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.stats{background:var(--ink);color:var(--paper)}
+.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.stats div{padding:28px 20px;border-left:1px solid #3a342e}
+.stats div:first-child{border-left:0;padding-left:0}
+.stats b{display:block;font:800 40px 'Barlow Condensed';color:var(--gold);text-transform:uppercase}
+.stats span{font-size:15px;opacity:.8}
+section{padding:96px 0}
+h2{font-size:clamp(44px,6vw,76px);font-weight:800;color:var(--maroon);margin-bottom:28px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.two p+p{margin-top:16px}
+.lede{font-size:21px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:2px solid var(--ink);margin-top:40px}
+.card{padding:28px 24px;border-left:2px solid var(--ink);background:#fff9ec}
+.card:first-child{border-left:0}
+.card h3{font-size:30px;font-weight:700;margin-bottom:10px}
+.card p{font-size:15.5px;color:var(--mute)}
+.card .n{font:800 15px 'Barlow Condensed';letter-spacing:.15em;color:var(--maroon);margin-bottom:14px}
+.dark{background:var(--ink);color:var(--paper)}
+.dark h2{color:var(--gold)}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}
+.tier{border:1px solid #4a423a;padding:32px 28px}
+.tier.top{background:var(--maroon);border-color:var(--maroon)}
+.tier h3{font-size:34px;font-weight:700;color:var(--gold)}
+.tier .amt{font:700 24px 'Barlow Condensed';margin:6px 0 14px}
+.tier li{font-size:15.5px;margin-left:18px;opacity:.9}
+.help{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:36px}
+.help div{border-top:4px solid var(--maroon);padding-top:16px}
+.help h3{font-size:28px;margin-bottom:8px}
+.help p{color:var(--mute);font-size:16px}
+.contact{background:var(--gold)}
+.contact h2{color:var(--ink)}
+.contact .btn{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.contact .btn:hover{background:transparent;color:var(--ink)}
+footer{background:var(--ink);color:#b9ae9f;padding:36px 0;font-size:14.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{color:var(--gold)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(max-width:860px){
+ nav a:not(.keep){display:none}
+ .two,.tiers,.help{grid-template-columns:1fr;gap:28px}
+ .cards{grid-template-columns:1fr 1fr}.card:nth-child(3){border-left:0}.card:nth-child(n+3){border-top:2px solid var(--ink)}
+ section{padding:64px 0}.hero{padding:72px 0}
+ .stats .wrap{grid-template-columns:1fr}.stats div{border-left:0;border-top:1px solid #3a342e;padding-left:0}.stats div:first-child{border:0}
+}
+@media(max-width:480px){.cards{grid-template-columns:1fr}.card{border-left:0!important;border-top:2px solid var(--ink)}.card:first-child{border-top:0}}
+</style></head><body>
+<header><div class="wrap"><a class="brand" href="#top">Marshwood <b>Wrestling</b> Boosters</a>
+<nav><a href="#about">About</a><a href="#support">What we fund</a><a href="#sponsor">Sponsor</a><a class="keep" href="#contact">Contact</a></nav></div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<div class="kick">Marshwood High School &middot; South Berwick, Maine</div>
+<h1>Back the <span>Hawks</span> on the mat</h1>
+<p>We are the parents, families, and friends who raise the funds and volunteer the hours that keep Marshwood wrestling strong.</p>
+<div class="cta"><a class="btn" href="#sponsor">Become a sponsor</a><a class="btn o" href="#about">Who we are</a></div>
+</div></div>
+
+<div class="stats"><div class="wrap">
+<div><b>Volunteer-run</b><span>Families and community members</span></div>
+<div><b>Community-funded</b><span>Fundraisers, concessions, sponsors</span></div>
+<div><b>All for the team</b><span>Every dollar supports the wrestlers</span></div>
+</div></div>
+
+<section id="about"><div class="wrap two">
+<div><h2>Behind every wrestler, a community</h2></div>
+<div><p class="lede">Marshwood Wrestling Boosters is a volunteer group that supports the Marshwood High School wrestling program in South Berwick, Maine.</p>
+<p>School budgets only stretch so far. We plan fundraising and supplement the program so athletes have the gear, travel, and experiences that make a season count, and so every kid who wants to wrestle can.</p>
+<p>You'll find us at community events like the holiday celebration, running the food concession for the team. Parents, alumni, neighbors, and local businesses are all welcome to join in.</p></div>
+</div></section>
+
+<section id="support" style="background:#ece4d2"><div class="wrap">
+<h2>What your support funds</h2>
+<p class="lede" style="max-width:640px">Booster dollars go straight back to the room, the team, and the season.</p>
+<div class="cards">
+<div class="card"><div class="n">01</div><h3>Equipment</h3><p>Singlets, warm-ups, headgear, and mat-room essentials.</p></div>
+<div class="card"><div class="n">02</div><h3>Tournaments</h3><p>Entry fees and travel for meets across the season.</p></div>
+<div class="card"><div class="n">03</div><h3>Team building</h3><p>Banquets, team dinners, and events that build a family.</p></div>
+<div class="card"><div class="n">04</div><h3>Recognition</h3><p>Awards and celebrations for wrestlers' hard work and progress.</p></div>
+</div></div></section>
+
+<section id="sponsor" class="dark"><div class="wrap">
+<h2>Sponsor the team</h2>
+<p class="lede" style="max-width:640px">Local businesses and families keep this program on its feet. Reach out to talk through sponsorship options and recognition for your business.</p>
+<div class="help">
+<div><h3>Businesses</h3><p>Put your name in front of the Marshwood community at home meets and online.</p></div>
+<div><h3>Families &amp; alumni</h3><p>Make a donation of any size or give your time at fundraisers and concessions.</p></div>
+<div><h3>Volunteers</h3><p>Help run events, work the concession stand, or lend a skill. Every hand counts.</p></div>
+</div>
+<p style="margin-top:40px"><a class="btn" href="#contact">Ask about sponsorship</a></p>
+</div></section>
+
+<section id="join"><div class="wrap two">
+<div><h2>Young wrestler? Start early.</h2></div>
+<div><p class="lede">Marshwood Little Hawks Wrestling is a separate nonprofit that introduces wrestling to kids in pre-K through 8th grade. It acts as a feeder for the high school team.</p>
+<p style="margin-top:20px"><a class="btn" style="background:var(--maroon);border-color:var(--maroon);color:var(--paper)" href="https://www.mlhw.org/" target="_blank" rel="noopener">Visit Little Hawks</a></p></div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap two">
+<div><h2>Get involved</h2></div>
+<div><p class="lede">Want to join the boosters, sponsor the team, or lend a hand at the next event? Get in touch and we'll point you to the right person.</p>
+<p style="margin-top:24px"><a class="btn" href="mailto:?subject=Marshwood%20Wrestling%20Boosters">Email the boosters</a></p></div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>&copy; 2026 Marshwood Wrestling Boosters &middot; 260 Dow Hwy, South Berwick, ME 03908</span><span>Go Hawks.</span></div></footer>
+</body></html>
