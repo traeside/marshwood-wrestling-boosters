@@ -78,6 +78,18 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:
 .note{margin-top:20px;font-size:15px;color:var(--mute)}
 .fund{background:var(--maroon);color:#fff}
 .fund h2{color:var(--gold)}
+.tl{margin-top:40px;border-left:4px solid var(--maroon);padding-left:0}
+.ev{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:22px 0 22px 28px;position:relative;border-bottom:1px solid var(--line)}
+.ev:before{content:"";position:absolute;left:-12px;top:30px;width:20px;height:20px;background:var(--gold);border:4px solid var(--maroon);border-radius:50%}
+.ev .y{font:800 40px 'Barlow Condensed';color:var(--maroon);line-height:1}
+.ev h3{font-size:28px;margin-bottom:6px}
+.ev p{color:var(--mute);font-size:16.5px}
+.hstats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:36px;background:var(--ink);color:#fff}
+.hstats div{padding:24px 20px;border-left:1px solid #3a3050}.hstats div:first-child{border-left:0}
+.hstats b{display:block;font:800 44px 'Barlow Condensed';color:var(--gold);line-height:1}
+.hstats span{font-size:14.5px;opacity:.85}
+.src{margin-top:24px;font-size:14px;color:var(--mute)}
+@media(max-width:860px){.ev{grid-template-columns:1fr;gap:6px}.hstats{grid-template-columns:1fr 1fr}.hstats div:nth-child(3){border-left:0}.hstats div:nth-child(n+3){border-top:1px solid #3a3050}}
 @media(max-width:860px){.row{grid-template-columns:1fr;gap:2px}}
 @media(max-width:860px){
  nav a:not(.keep){display:none}
@@ -89,7 +101,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:
 @media(max-width:480px){.cards{grid-template-columns:1fr}.card{border-left:0!important;border-top:2px solid var(--ink)}.card:first-child{border-top:0}}
 </style></head><body>
 <header><div class="wrap"><a class="brand" href="#top">Marshwood <b>Wrestling</b> Boosters</a>
-<nav><a href="#about">About</a><a href="#support">What we fund</a><a href="#schedule">Schedule</a><a href="#shop">Shop</a><a href="#sponsor">Sponsor</a><a class="keep" href="#contact">Contact</a></nav></div></header>
+<nav><a href="#about">About</a><a href="#support">What we fund</a><a href="#history">History</a><a href="#schedule">Schedule</a><a href="#shop">Shop</a><a href="#sponsor">Sponsor</a><a class="keep" href="#contact">Contact</a></nav></div></header>
 
 <main id="top">
 <div class="hero"><div class="wrap">
@@ -111,6 +123,28 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:
 <p>The team is a co-op: Marshwood wrestlers compete alongside athletes from Traip Academy in neighboring Kittery, so our boosters support students from both schools.</p>
 <p>School budgets only stretch so far. We plan fundraising and supplement the program so athletes have the gear, travel, and experiences that make a season count, and so every kid who wants to wrestle can.</p>
 <p>You'll find us at community events like the holiday celebration, running the food concession for the team. Parents, alumni, neighbors, and local businesses are all welcome to join in.</p></div>
+</div></section>
+
+<section id="history" style="background:#ece6f7"><div class="wrap">
+<h2>Hawks wrestling history</h2>
+<p class="lede" style="max-width:680px">Decades of state titles, four-time champions, and a coach who built a program from the ground up.</p>
+<div class="hstats">
+<div><b>10</b><span>State team titles under Coach Matt Rix (6 Class A, 4 Class B)</span></div>
+<div><b>85</b><span>Individual state champions under Rix</span></div>
+<div><b>624</b><span>Dual meet wins in Rix's 1985-2018 career</span></div>
+<div><b>46</b><span>Wrestlers on the 100-win banner since 1990</span></div>
+</div>
+<div class="tl">
+<div class="ev"><div class="y">1985</div><div><h3>The Rix era begins</h3><p>Matt Rix takes over as head coach and builds the program from the youth level up, founding the Marshwood youth program and the junior high program. He leads the Hawks for 33 seasons.</p></div></div>
+<div class="ev"><div class="y">1989</div><div><h3>First team state title</h3><p>Marshwood wins its first state championship in Class B. The Hawks go on to win four Class B titles between 1989 and 1999.</p></div></div>
+<div class="ev"><div class="y">2000</div><div><h3>Up to Class A, new home</h3><p>The Hawks move up to Class A, and the school moves to its current campus on Route 236 in South Berwick.</p></div></div>
+<div class="ev"><div class="y">2012</div><div><h3>First Class A championship</h3><p>Freshman Cody Hughes goes 51-2 and is named outstanding wrestler as Marshwood wins the first Class A title in program history.</p></div></div>
+<div class="ev"><div class="y">2015</div><div><h3>Four straight, and a record</h3><p>The Hawks win a fourth consecutive Class A title. Hughes and Jackson Howarth each win a fourth individual state title, and Hughes sets the Maine record for career wins with 205. They join Jon Hussey and Tyler Davidson as Marshwood's four-time champions.</p></div></div>
+<div class="ev"><div class="y">2018</div><div><h3>Rix retires on top</h3><p>Rix's final team wins the Class A title, Marshwood's sixth in seven years. His career ends with a 624-129-5 dual meet record and a place in the Maine Wrestling Hall of Fame. Former Hawk and longtime assistant Pat Howard takes over as head coach.</p></div></div>
+<div class="ev"><div class="y">2025</div><div><h3>Two more join the 100-win banner</h3><p>Jack Anderson and Cody Bubier reach 100 career wins, adding their names to the banner in the school gym.</p></div></div>
+<div class="ev"><div class="y">2026</div><div><h3>Hall of Fame honors</h3><p>The 2015 state champion team is inducted into the Marshwood High School Hall of Fame and Excellence. Today the Marshwood/Traip team carries the tradition forward.</p></div></div>
+</div>
+<p class="src">Sources: <a href="https://www.casciac.org/pdfs/CNESSPAWrestlingProgram2023.pdf" target="_blank" rel="noopener">CIAC New England wrestling program</a>, <a href="http://mainewrestlinghof.blogspot.com/2012/04/" target="_blank" rel="noopener">Foster's Daily Democrat (2012)</a>, <a href="http://mainewrestlinghof.blogspot.com/2015/02/class-wrestling-marshwood-remains-best.html" target="_blank" rel="noopener">Portland Press Herald (2015)</a>, <a href="https://www.bangordailynews.com/2018/02/18/sports/marshwood-overcomes-adversity-to-claim-6th-state-wrestling-title-in-7-years/" target="_blank" rel="noopener">Bangor Daily News (2018)</a>, <a href="https://www.fosters.com/story/sports/high-school/2019/12/07/declining-numbers-challenge-marshwood-wrestling/2130310007/" target="_blank" rel="noopener">Foster's (2019)</a>, <a href="https://www.seacoastonline.com/story/sports/high-school/2025/01/13/marshwood-wrestlers-100-wins-jack-anderson-cody-bubier/77581505007" target="_blank" rel="noopener">Seacoastonline (2025)</a>, <a href="https://sports.yahoo.com/articles/marshwood-hall-fame-induct-11-180533411.html" target="_blank" rel="noopener">Marshwood Hall of Fame (2026)</a>, <a href="https://en.wikipedia.org/wiki/Marshwood_High_School" target="_blank" rel="noopener">Wikipedia</a>.</p>
 </div></section>
 
 <section id="support" style="background:#ece6f7"><div class="wrap">
