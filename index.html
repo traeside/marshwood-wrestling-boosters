@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Marshwood Wrestling Boosters | South Berwick, Maine</title>
 <meta name="description" content="Marshwood Wrestling Boosters support the Marshwood High School wrestling program in South Berwick, Maine.">
-<script>try{if(sessionStorage.getItem("mwb")!=="1")document.documentElement.classList.add("locked")}catch(e){document.documentElement.classList.add("locked")}</script>
+<script>document.documentElement.classList.add("locked")</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -124,7 +124,7 @@ td{padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 </style></head><body>
 <div id="gate"><form id="gf" autocomplete="off"><h1>Marshwood Wrestling Boosters</h1><p>This site is private for now. Enter the password to continue.</p><label for="pw" class="sr" style="position:absolute;left:-9999px">Password</label><input id="pw" type="password" placeholder="Password" autofocus><div class="err" id="ge" role="alert"></div><button class="btn" type="submit">Enter</button></form></div>
 <script>
-document.getElementById("gf").addEventListener("submit",async function(e){e.preventDefault();var v=document.getElementById("pw").value;var b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(v));var h=Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,"0")}).join("");if(h==="c5f584a17a7c7cbd324ac13f135d631eb10882c66a0a434aa14b0c17e7842158"){try{sessionStorage.setItem("mwb","1")}catch(_){}document.documentElement.classList.remove("locked")}else{document.getElementById("ge").textContent="Incorrect password. Try again."}});
+document.getElementById("gf").addEventListener("submit",async function(e){e.preventDefault();var v=document.getElementById("pw").value;var b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(v));var h=Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,"0")}).join("");if(h==="c5f584a17a7c7cbd324ac13f135d631eb10882c66a0a434aa14b0c17e7842158"){document.documentElement.classList.remove("locked")}else{document.getElementById("ge").textContent="Incorrect password. Try again."}});
 </script>
 
 <header><div class="wrap"><a class="brand" href="#top">Marshwood <b>Wrestling</b> Boosters</a>
