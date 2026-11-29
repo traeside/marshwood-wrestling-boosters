@@ -22,7 +22,7 @@ body{font:17px/1.6 Barlow,system-ui,sans-serif;color:var(--ink);background:var(-
 h1,h2,h3,.disp{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;line-height:.95;letter-spacing:.01em}
 a{color:inherit}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-header{position:sticky;top:0;z-index:10;background:var(--ink);color:var(--paper)}
+html{scroll-padding-top:120px}header{position:sticky;top:0;z-index:10;background:var(--ink);color:var(--paper)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .brand{font:800 22px 'Barlow Condensed';text-transform:uppercase;letter-spacing:.04em;text-decoration:none}
 .brand b{color:var(--gold)}
@@ -86,6 +86,17 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:
 .row.home{background:#f1ebfb}.tag{font:700 14px "Barlow Condensed";text-transform:uppercase;letter-spacing:.1em;background:var(--maroon);color:#fff;padding:2px 8px;margin-left:8px;vertical-align:middle}
 .facts{list-style:none;padding:0;margin-top:18px}.facts li{padding:10px 0;border-top:1px solid rgba(255,255,255,.25)}.facts b{color:var(--gold)}
 .note{margin-top:20px;font-size:15px;color:var(--mute)}
+#weekbar{display:block;background:var(--gold);color:var(--ink);text-decoration:none;border-top:1px solid rgba(0,0,0,.15)}
+#weekbar[hidden]{display:none}
+#weekbar .wrap{display:flex;gap:14px;align-items:center;padding-top:7px;padding-bottom:7px;font:600 15px/1.25 "Barlow"}
+#weekbar .wl{font:700 13px "Barlow Condensed";text-transform:uppercase;letter-spacing:.12em;background:var(--maroon);color:#fff;padding:3px 9px;white-space:nowrap}
+#weekbar .wt{flex:1}#weekbar .wt b{font-weight:700}
+#weekbar .wm{font:700 13px "Barlow Condensed";text-transform:uppercase;letter-spacing:.1em;color:var(--maroon);white-space:nowrap}
+@media(max-width:700px){#weekbar .wm{display:none}#weekbar .wrap{font-size:14px}}
+.curfund{margin-top:32px;background:var(--maroon);color:#fff;padding:26px 30px;display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.curfund .k{font:700 13px "Barlow Condensed";text-transform:uppercase;letter-spacing:.14em;color:var(--gold)}
+.curfund h3{margin:4px 0 6px;font:700 2rem/1.05 "Barlow Condensed";text-transform:uppercase;color:#fff}
+.curfund p{margin:0;max-width:560px}
 .fund{background:var(--maroon);color:#fff}
 .fund h2{color:var(--gold)}
 .cal{display:grid;grid-template-columns:1.1fr .9fr;gap:24px 48px;align-items:start}
@@ -149,7 +160,8 @@ document.getElementById("gf").addEventListener("submit",async function(e){e.prev
 </script>
 
 <header><div class="wrap"><a class="brand" href="#top">Marshwood <b>Wrestling</b> Boosters</a>
-<nav><a href="#about">About</a><a href="#support">What we fund</a><a href="#history">History</a><a href="#roster">Roster</a><a href="#schedule">Schedule</a><a href="#shop">Shop</a><a href="#sponsor">Sponsor</a><a class="keep" href="#contact">Contact</a></nav></div></header>
+<nav><a href="#about">About</a><a href="#support">What we fund</a><a href="#history">History</a><a href="#roster">Roster</a><a href="#schedule">Schedule</a><a href="#shop">Shop</a><a href="#sponsor">Sponsor</a><a class="keep" href="#contact">Contact</a></nav></div>
+<a id="weekbar" href="#schedule" hidden><div class="wrap"><span class="wl">This week</span><span class="wt"></span><span class="wm">Full schedule</span></div></a></header>
 
 <main id="top">
 <div class="hero"><div class="wrap">
@@ -225,7 +237,9 @@ document.getElementById("gf").addEventListener("submit",async function(e){e.prev
 <div class="card"><div class="n">02</div><h3>Tournaments</h3><p>Entry fees and travel for meets across the season.</p></div>
 <div class="card"><div class="n">03</div><h3>Team building</h3><p>Banquets, team dinners, and events that build a family.</p></div>
 <div class="card"><div class="n">04</div><h3>Recognition</h3><p>Awards and celebrations for wrestlers' hard work and progress.</p></div>
-</div></div></section>
+</div>
+<div class="curfund"><div><div class="k">Current fundraiser</div><h3>January 2027 fundraiser calendar</h3><p>31 chances to win for $10, with a prize every day in January and a 43&quot; Vizio Smart TV on January 31. Every calendar sold goes toward the items above.</p></div><a class="btn" href="#calendar">See the calendar</a></div>
+</div></section>
 
 <section id="roster" style="background:#ece6f7"><div class="wrap">
 <h2>2026-27 roster</h2>
@@ -302,4 +316,23 @@ document.getElementById("gf").addEventListener("submit",async function(e){e.prev
 </main>
 
 <footer><div class="wrap"><span>&copy; 2026 Marshwood Wrestling Boosters &middot; 260 Dow Hwy, South Berwick, ME 03908</span><span>Go Hawks.</span></div></footer>
+<script>
+(function(){
+var E=[["2026-12-02","","Deering / Wells (home)","5:00 PM","Marshwood"],["2026-12-05","","Sullivan Duals","9:30 AM","York"],["2026-12-09","","Fryeburg / Biddeford / Thornton","5:00 PM","Thornton Academy"],["2026-12-12","","Tiger Tournament","9:30 AM","Gardiner"],["2026-12-16","","Sanford / Bonny Eagle","5:00 PM","Bonny Eagle"],["2026-12-18","2026-12-19","Lowell Holiday Tournament","9:00 AM","Tsongas Center, Lowell"],["2027-01-02","","SWAT","9:00 AM","Sanford"],["2027-01-06","","Kennebunk / Cheverus / Falmouth (home)","5:00 PM","Marshwood"],["2027-01-09","","Bob Walker Duals","8:15 AM","Kennebunk"],["2027-01-13","","Massabesic / Wolfpack","5:00 PM","Windham"],["2027-01-16","","HOF Duals","9:00 AM","Merrimack"],["2027-01-18","","Skowhegan Girls Tournament","10:00 AM","Skowhegan"],["2027-01-20","","Noble / York (home)","5:00 PM","Marshwood"],["2027-01-23","","Mustang Duals","9:30 AM","Massabesic"],["2027-01-30","","Class A South Regional","10:00 AM","Massabesic"],["2027-02-06","","Class A State Championship","10:00 AM","Cross Center, Bangor"],["2027-02-13","","State Dual Championship","10:00 AM","Providence, RI"],["2027-02-16","","Girls State Championship","10:00 AM","Windham"],["2027-02-19","","NEQ / All-State Championship","10:00 AM","Sanford"],["2027-03-06","2027-03-07","New England Championship","9:00 AM","Providence, RI"]];
+var bar=document.getElementById("weekbar");if(!bar)return;
+var M=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],D=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+function p(x){var a=x.split("-");return new Date(+a[0],+a[1]-1,+a[2]);}
+var n=new Date(),t=new Date(n.getFullYear(),n.getMonth(),n.getDate());
+var week=new Date(t.getTime()+7*864e5);
+var up=E.filter(function(e){return p(e[1]||e[0])>=t;});
+var label="This week",html="";
+function fmt(e){var s=p(e[0]),d=e[1]?M[s.getMonth()]+" "+s.getDate()+"-"+p(e[1]).getDate():D[s.getDay()]+", "+M[s.getMonth()]+" "+s.getDate();
+return "<b>"+e[2]+"</b> &middot; "+d+", "+e[3]+" &middot; "+e[4];}
+if(!up.length){label="Season";html="The 2026-27 season is complete. Thank you for supporting the Hawks.";}
+else{var w=up.filter(function(e){return p(e[0])<week;}).slice(0,2);
+if(w.length){html=w.map(fmt).join(" &nbsp;|&nbsp; ");}
+else{label="Next up";html=fmt(up[0]);}}
+bar.querySelector(".wt").innerHTML=html;bar.querySelector(".wl").textContent=label;bar.hidden=false;
+})();
+</script>
 </body></html>
