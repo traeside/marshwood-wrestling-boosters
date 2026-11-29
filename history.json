@@ -1,0 +1,3837 @@
+{
+ "intro": "Fifty years of Hawks wrestling: team titles, four-time state champions, national honors, and a coach who built a dynasty.",
+ "stats": [
+  {
+   "value": "10",
+   "label": "State team titles (6 Class A, 4 Class B)"
+  },
+  {
+   "value": "94",
+   "label": "Individual state titles won"
+  },
+  {
+   "value": "5",
+   "label": "Four-time state champions"
+  },
+  {
+   "value": "51",
+   "label": "Wrestlers with 100 career wins"
+  }
+ ],
+ "timeline": [
+  {
+   "year": "1976",
+   "title": "Where the record begins",
+   "text": "Ed Moriarty coaches the Hawks, and Frank Leach, Jim Little and Mike Anderson place third at the state meet in the first years on record."
+  },
+  {
+   "year": "1979",
+   "title": "First individual state champion",
+   "text": "Denny Boston wins the 119-pound state title, and repeats in 1980."
+  },
+  {
+   "year": "1986",
+   "title": "The Matt Rix era begins",
+   "text": "Rix takes over as head coach and leads the program through 2018, building the youth and junior high programs that feed the team."
+  },
+  {
+   "year": "1989",
+   "title": "First team state title",
+   "text": "The Hawks win the Class B state championship. More Class B titles follow in 1993, 1997 and 1999, when the team goes 14-0 and scores 188.5 points."
+  },
+  {
+   "year": "2000",
+   "title": "Moving up to Class A",
+   "text": "Marshwood steps up to Class A and moves into its current school in South Berwick."
+  },
+  {
+   "year": "2002-05",
+   "title": "Deanna Rix, national champion",
+   "text": "Deanna Rix wins Fargo women's freestyle national titles in 2002, 2004 and 2005, and New England titles in 2003 and 2004 in the girls division."
+  },
+  {
+   "year": "2008",
+   "title": "Jon Hussey wins a fourth title",
+   "text": "Hussey completes four straight state championships (2005-08), the first four-timer in program history."
+  },
+  {
+   "year": "2012",
+   "title": "First Class A championship",
+   "text": "The Hawks win Class A for the first time, beginning a run of titles in 2012, 2013, 2014 and 2015."
+  },
+  {
+   "year": "2015",
+   "title": "Record-setting seniors",
+   "text": "Jackson Howarth and Cody Hughes each win a fourth state title. Hughes finishes with 217 career wins, and Brett Gerry, Howarth and Hughes all pass 150. The team takes fourth at the New England championships."
+  },
+  {
+   "year": "2017",
+   "title": "A New England champion",
+   "text": "Bradley Beaulieu wins his fourth state title and the New England championship at 138 pounds, finishing with a school-record 246 wins."
+  },
+  {
+   "year": "2018",
+   "title": "Rix retires on top",
+   "text": "The Hawks win Class A for the sixth time in seven years in Rix's last season. Pat Howard takes over as head coach."
+  },
+  {
+   "year": "2024-26",
+   "title": "A new generation",
+   "text": "Marshwood/Traip wrestler Kylan Berry wins Class A state titles in 2024 and 2025, and Cody Bubier wins in 2025. The team finishes second at the 2025 state meet with 107 points, and fourth in 2026 under head coach Luke Howarth."
+  }
+ ],
+ "sections": [
+  {
+   "group": "Summary tables"
+  },
+  {
+   "title": "Team results by year",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Year",
+      "Class",
+      "Head coach",
+      "Dual record",
+      "State finish",
+      "Title"
+     ],
+     "rows": [
+      [
+       "1976",
+       "—",
+       "Ed Moriarty",
+       "—",
+       "—",
+       ""
+      ],
+      [
+       "1977",
+       "—",
+       "Ed Moriarty",
+       "—",
+       "—",
+       ""
+      ],
+      [
+       "1978",
+       "—",
+       "Ed Moriarty",
+       "—",
+       "—",
+       ""
+      ],
+      [
+       "1979",
+       "—",
+       "Ed Moriarty",
+       "—",
+       "—",
+       ""
+      ],
+      [
+       "1980",
+       "A",
+       "Ed Moriarty",
+       "—",
+       "—",
+       ""
+      ],
+      [
+       "1981",
+       "A",
+       "Ed Moriarty",
+       "—",
+       "—",
+       ""
+      ],
+      [
+       "1982",
+       "—",
+       "Ed Moriarty",
+       "—",
+       "—",
+       ""
+      ],
+      [
+       "1983",
+       "B",
+       "Ed Moriarty",
+       "—",
+       "—",
+       ""
+      ],
+      [
+       "1984",
+       "—",
+       "Steve Patten",
+       "—",
+       "—",
+       ""
+      ],
+      [
+       "1985",
+       "B",
+       "Steve Patten",
+       "—",
+       "—",
+       ""
+      ],
+      [
+       "1986",
+       "—",
+       "Matt Rix",
+       "1-14",
+       "—",
+       ""
+      ],
+      [
+       "1987",
+       "B",
+       "Matt Rix",
+       "10-6",
+       "4th",
+       ""
+      ],
+      [
+       "1988",
+       "B",
+       "Matt Rix",
+       "16-1",
+       "3rd",
+       ""
+      ],
+      [
+       "1989",
+       "B",
+       "Matt Rix",
+       "17-1",
+       "1st",
+       "Champion"
+      ],
+      [
+       "1990",
+       "B",
+       "Matt Rix",
+       "18-1-1",
+       "2nd",
+       ""
+      ],
+      [
+       "1991",
+       "B",
+       "Matt Rix",
+       "18-6",
+       "3rd",
+       ""
+      ],
+      [
+       "1992",
+       "B",
+       "Matt Rix",
+       "18-4",
+       "2nd",
+       ""
+      ],
+      [
+       "1993",
+       "B",
+       "Matt Rix",
+       "20-5-1",
+       "1st",
+       "Champion"
+      ],
+      [
+       "1994",
+       "B",
+       "Matt Rix",
+       "23-2",
+       "4th",
+       ""
+      ],
+      [
+       "1995",
+       "B",
+       "Matt Rix",
+       "21-4",
+       "4th",
+       ""
+      ],
+      [
+       "1996",
+       "B",
+       "Matt Rix",
+       "20-4",
+       "4th",
+       ""
+      ],
+      [
+       "1997",
+       "B",
+       "Matt Rix",
+       "23-1",
+       "1st",
+       "Champion"
+      ],
+      [
+       "1998",
+       "B",
+       "Matt Rix",
+       "15-1",
+       "2nd",
+       ""
+      ],
+      [
+       "1999",
+       "B",
+       "Matt Rix",
+       "14-0",
+       "1st - 188.5",
+       "Champion"
+      ],
+      [
+       "2000",
+       "A",
+       "Matt Rix",
+       "16-3",
+       "5th - 65",
+       ""
+      ],
+      [
+       "2001",
+       "A",
+       "Matt Rix",
+       "16-5",
+       "4th - 85",
+       ""
+      ],
+      [
+       "2002",
+       "A",
+       "Matt Rix",
+       "14-1",
+       "4th - 82",
+       ""
+      ],
+      [
+       "2003",
+       "A",
+       "Matt Rix",
+       "15-4",
+       "4th - 81",
+       ""
+      ],
+      [
+       "2004",
+       "A",
+       "Matt Rix",
+       "27-4",
+       "2nd - 155.5",
+       ""
+      ],
+      [
+       "2005",
+       "A",
+       "Matt Rix",
+       "25-3",
+       "2nd - 140.5",
+       ""
+      ],
+      [
+       "2006",
+       "A",
+       "Matt Rix",
+       "20-12",
+       "3rd - 71",
+       ""
+      ],
+      [
+       "2007",
+       "A",
+       "Matt Rix",
+       "16-7-2",
+       "7th - 59",
+       ""
+      ],
+      [
+       "2008",
+       "A",
+       "Matt Rix",
+       "20-8",
+       "6th - 59.5",
+       ""
+      ],
+      [
+       "2009",
+       "A",
+       "Matt Rix",
+       "10-16",
+       "11th - 24",
+       ""
+      ],
+      [
+       "2010",
+       "A",
+       "Matt Rix",
+       "22-4",
+       "5th -72",
+       ""
+      ],
+      [
+       "2011",
+       "A",
+       "Matt Rix",
+       "23-4",
+       "2nd - 126",
+       ""
+      ],
+      [
+       "2012",
+       "A",
+       "Matt Rix",
+       "23-1",
+       "1st - 167",
+       "Champion"
+      ],
+      [
+       "2013",
+       "A",
+       "Matt Rix",
+       "22-1",
+       "1st - 201",
+       "Champion"
+      ],
+      [
+       "2014",
+       "A",
+       "Matt Rix",
+       "26-1-1",
+       "1st - 179",
+       "Champion"
+      ],
+      [
+       "2015",
+       "A",
+       "Matt Rix",
+       "28-1",
+       "1st - 183",
+       "Champion"
+      ],
+      [
+       "2016",
+       "A",
+       "Matt Rix",
+       "21-1",
+       "2nd - 123",
+       ""
+      ],
+      [
+       "2017",
+       "A",
+       "Matt Rix",
+       "26-1",
+       "1st - 184",
+       "Champion"
+      ],
+      [
+       "2018",
+       "A",
+       "Matt Rix",
+       "20-2",
+       "1st - 117",
+       "Champion"
+      ],
+      [
+       "2019",
+       "A",
+       "Pat Howard",
+       "—",
+       "2nd - 76.5",
+       ""
+      ],
+      [
+       "2020",
+       "A",
+       "Pat Howard",
+       "—",
+       "4th - 74",
+       ""
+      ],
+      [
+       "2022",
+       "A",
+       "Tom Howarth",
+       "0-18",
+       "20th - 3",
+       ""
+      ],
+      [
+       "2023",
+       "A",
+       "Tom Howarth",
+       "5-20",
+       "17th - 18",
+       ""
+      ],
+      [
+       "2024",
+       "A",
+       "Tom Howarth",
+       "19-12",
+       "7th - 51.5",
+       ""
+      ],
+      [
+       "2025",
+       "A",
+       "Tom Howarth",
+       "22-11",
+       "2nd - 107",
+       ""
+      ],
+      [
+       "2026",
+       "A",
+       "Luke Howarth",
+       "20-10",
+       "4th - 54.5",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Individual state champions",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Year",
+      "Champions (weight)"
+     ],
+     "rows": [
+      [
+       "1979",
+       "Denny Boston (119)"
+      ],
+      [
+       "1980",
+       "Denny Boston (119) x2"
+      ],
+      [
+       "1983",
+       "Myles Moriarty (145)"
+      ],
+      [
+       "1988",
+       "Todd Hughes (119); Shane May (145)"
+      ],
+      [
+       "1989",
+       "Fred Ricketts (160); Abel Schultze (189)"
+      ],
+      [
+       "1990",
+       "Abel Schultze (275) x2"
+      ],
+      [
+       "1993",
+       "Keith Parent (112); Matt Comeau (145); Travis Moore (152); Todd Donhauser (160)"
+      ],
+      [
+       "1994",
+       "Keith Parent (119) x2; John Short (189)"
+      ],
+      [
+       "1995",
+       "Keith Parent (125) x3; Josh Getchell (171)"
+      ],
+      [
+       "1996",
+       "Jake Demaris (103); Daric Buttrick (130); Scott Holton (215)"
+      ],
+      [
+       "1997",
+       "Daryl Buttrick (103); Jake Demaris (112) x2; Daric Buttrick (140) x2; Andy Wright (275)"
+      ],
+      [
+       "1998",
+       "Dan Whelan (103); Daryl Buttrick (112) x2; Dustin Buttrick (160); Tom Whelan (171); Scott Holton (215) x2; Andy Wright (275) x2"
+      ],
+      [
+       "1999",
+       "Pat Howard (112); Jake Demaris (130) x3; Craig Gould (135); Dustin Buttrick (160) x2; Tom Whelan (171) x2; Scott Holton (215) x3"
+      ],
+      [
+       "2000",
+       "Daryl Buttrick (119) x3; Dan Whelan (135) x2"
+      ],
+      [
+       "2001",
+       "Pat Howard (125) x2; Dan Whelan (140) x3; Kyle Pietrowski (275)"
+      ],
+      [
+       "2002",
+       "Pat Howard (130) x3; Ben Conte (140); Cody Lightfoot (189)"
+      ],
+      [
+       "2003",
+       "Colby Lamson (145)"
+      ],
+      [
+       "2004",
+       "Colby Lamson (145) x2; Tad Butterfield (160); Jon Brooks (171)"
+      ],
+      [
+       "2005",
+       "Jon Hussey (125); Colby Lamson (145) x3; Nathan Webster (215)"
+      ],
+      [
+       "2006",
+       "Jon Hussey (135) x2"
+      ],
+      [
+       "2007",
+       "Jon Hussey (152) x3"
+      ],
+      [
+       "2008",
+       "Jon Hussey (160) x4"
+      ],
+      [
+       "2009",
+       "Jake Rasque (112)"
+      ],
+      [
+       "2010",
+       "Tyler Davidson (103); Jake Rasque (112) x2"
+      ],
+      [
+       "2011",
+       "Tyler Davidson (112) x2; Jake Rasque (119) x3; Josh Perschy (285)"
+      ],
+      [
+       "2012",
+       "Tyler Davidson (113) x3; Jackson Howarth (132); Cody Hughes (138); Nick Janes (145)"
+      ],
+      [
+       "2013",
+       "Tyler Davidson (120) x4; Trevor Smith (132); Nick Janes (138) x2; Jackson Howarth (145) x2; Cody Hughes (152) x2; Brett Gerry (182)"
+      ],
+      [
+       "2014",
+       "Bradley Beaulieu (113); Shamus McManus (145); Jackson Howarth (152) x3; Cody Hughes (160) x3; Brett Gerry (182) x2"
+      ],
+      [
+       "2015",
+       "Bradley Beaulieu (126) x2; Killian Murphy (132); Jackson Howarth (160) x4; Cody Hughes (170) x4; Brett Gerry (182) x3"
+      ],
+      [
+       "2016",
+       "Kyle Glidden (113); Bradley Beaulieu (126) x3; Aiden Whitis (138); Justin Stacey (182)"
+      ],
+      [
+       "2017",
+       "Matt Thompson (120); Bradley Beaulieu (138) x4; James Thompson (195)"
+      ],
+      [
+       "2018",
+       "Liam Coomey (126); David Spinney (138)"
+      ],
+      [
+       "2019",
+       "David Spinney (152) x2"
+      ],
+      [
+       "2020",
+       "Carsen Goodwin (138); Colby Isabelle (152)"
+      ],
+      [
+       "2024",
+       "Kylan Berry (106)"
+      ],
+      [
+       "2025",
+       "Kylan Berry (113) x2; Cody Bubier (157)"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "text": "x2, x3 and x4 mark a wrestler's second, third or fourth state title.",
+     "tight": false
+    }
+   ]
+  },
+  {
+   "title": "Girls state placers",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Year",
+      "Weight",
+      "Wrestler",
+      "State finish"
+     ],
+     "rows": [
+      [
+       "2024",
+       "100",
+       "Kelsie Strong",
+       "4th"
+      ],
+      [
+       "2024",
+       "152",
+       "Savannah Chapman",
+       "4th"
+      ],
+      [
+       "2025",
+       "100",
+       "Kelsie Strong",
+       "3rd"
+      ],
+      [
+       "2025",
+       "126",
+       "Savannah Chapman",
+       "3rd"
+      ],
+      [
+       "2026",
+       "107",
+       "Kelsie Strong",
+       "2nd"
+      ],
+      [
+       "2026",
+       "132",
+       "Savannah Chapman",
+       "4th"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Girls team results at the state meet: 2024, 19th (17 points); 2025, 8th (44.5); 2026, 7th (49.5). Kelsie Strong also placed 3rd (2025) and 5th (2026) in the girls division at the New England championships.",
+     "tight": false
+    }
+   ]
+  },
+  {
+   "title": "100-win and 150-win clubs",
+   "blocks": [
+    {
+     "type": "note",
+     "text": "150-win club",
+     "tight": true
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Year",
+      "Name",
+      "Career wins"
+     ],
+     "rows": [
+      [
+       "1997",
+       "Daric Buttrick",
+       "164"
+      ],
+      [
+       "1999",
+       "Dustin Buttrick",
+       "160"
+      ],
+      [
+       "2000",
+       "Daryl Buttrick",
+       "182"
+      ],
+      [
+       "2002",
+       "Pat Howard",
+       "157"
+      ],
+      [
+       "2005",
+       "Colby Lamson",
+       "157"
+      ],
+      [
+       "2005",
+       "Deanna Rix",
+       "154"
+      ],
+      [
+       "2008",
+       "Jon Hussey",
+       "194"
+      ],
+      [
+       "2011",
+       "Jake Rasque",
+       "160"
+      ],
+      [
+       "2015",
+       "Brett Gerry",
+       "178"
+      ],
+      [
+       "2015",
+       "Jackson Howarth",
+       "195"
+      ],
+      [
+       "2015",
+       "Cody Hughes",
+       "217"
+      ],
+      [
+       "2017",
+       "Bradley Beaulieu",
+       "246"
+      ],
+      [
+       "2019",
+       "Dylan Strong",
+       "151"
+      ],
+      [
+       "2025",
+       "Cody Bubier",
+       "153"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "text": "100-win club",
+     "tight": false
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Year",
+      "Name",
+      "Career wins"
+     ],
+     "rows": [
+      [
+       "1990",
+       "Todd Hughes",
+       "114"
+      ],
+      [
+       "1990",
+       "Abel Schultze",
+       "113"
+      ],
+      [
+       "1991",
+       "Brian Jacques",
+       "112"
+      ],
+      [
+       "1995",
+       "Keith Parent",
+       "116"
+      ],
+      [
+       "1996",
+       "Daric Buttrick",
+       "164"
+      ],
+      [
+       "1998",
+       "Dustin Buttrick",
+       "160"
+      ],
+      [
+       "1998",
+       "Andy Wright",
+       "113"
+      ],
+      [
+       "1998",
+       "Craig Gould",
+       "144"
+      ],
+      [
+       "1998",
+       "Jake Demaris",
+       "131"
+      ],
+      [
+       "1998",
+       "Tom Whelan",
+       "129"
+      ],
+      [
+       "1999",
+       "Daryl Buttrick",
+       "182"
+      ],
+      [
+       "1999",
+       "Scott Holton",
+       "115"
+      ],
+      [
+       "2000",
+       "Justin Wheeler",
+       "127"
+      ],
+      [
+       "2001",
+       "Dan Whelan",
+       "120"
+      ],
+      [
+       "2001",
+       "Pat Howard",
+       "157"
+      ],
+      [
+       "2002",
+       "Cody Lightfoot",
+       "101"
+      ],
+      [
+       "2004",
+       "Tad Butterfield",
+       "111"
+      ],
+      [
+       "2004",
+       "Jonathon Brooks",
+       "108"
+      ],
+      [
+       "2004",
+       "Colby Lamson",
+       "157"
+      ],
+      [
+       "2004",
+       "Deanna Rix",
+       "154"
+      ],
+      [
+       "2005",
+       "Anthony Moriarty",
+       "132"
+      ],
+      [
+       "2007",
+       "Jon Hussey",
+       "194"
+      ],
+      [
+       "2008",
+       "Matty Rix",
+       "121"
+      ],
+      [
+       "2010",
+       "Jake Rasque",
+       "160"
+      ],
+      [
+       "2011",
+       "Josh Perschy",
+       "119"
+      ],
+      [
+       "2012",
+       "Nick Ricker",
+       "110"
+      ],
+      [
+       "2012",
+       "Tyler Davidson",
+       "147"
+      ],
+      [
+       "2012",
+       "Nick Janes",
+       "142"
+      ],
+      [
+       "2013",
+       "Trevor Smith",
+       "127"
+      ],
+      [
+       "2013",
+       "Elliot Allen",
+       "112"
+      ],
+      [
+       "2013",
+       "Luke Howarth",
+       "119"
+      ],
+      [
+       "2014",
+       "Darren LaPointe",
+       "104"
+      ],
+      [
+       "2015",
+       "Brett Gerry",
+       "178"
+      ],
+      [
+       "2015",
+       "Jackson Howarth",
+       "195"
+      ],
+      [
+       "2015",
+       "Cody Hughes",
+       "217"
+      ],
+      [
+       "2016",
+       "Justin Stacey",
+       "114"
+      ],
+      [
+       "2016",
+       "Aidan Whitis",
+       "122"
+      ],
+      [
+       "2017",
+       "Bradley Beaulieu",
+       "246"
+      ],
+      [
+       "2017",
+       "Matt Caverly",
+       "134"
+      ],
+      [
+       "2017",
+       "Zach Eastman",
+       "110"
+      ],
+      [
+       "2019",
+       "Dylan Strong",
+       "151"
+      ],
+      [
+       "2019",
+       "David Spinney",
+       "147"
+      ],
+      [
+       "2019",
+       "Liam Coomey",
+       "146"
+      ],
+      [
+       "2019",
+       "Carsen Goodwin",
+       "146"
+      ],
+      [
+       "2020",
+       "Sean Moriarty",
+       "125"
+      ],
+      [
+       "2020",
+       "Zach Mercier",
+       "100"
+      ],
+      [
+       "2025",
+       "Cody Bubier",
+       "153"
+      ],
+      [
+       "2025",
+       "Jack Anderson",
+       "131"
+      ],
+      [
+       "2026",
+       "Rogan Boisvert",
+       "—"
+      ],
+      [
+       "2026",
+       "Jacob Brengolini (T)",
+       "—"
+      ],
+      [
+       "2026",
+       "Kelsie Strong",
+       "—"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "group": "State meet"
+  },
+  {
+   "title": "All individual state placers",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Year",
+      "Weight",
+      "Wrestler",
+      "State finish"
+     ],
+     "rows": [
+      [
+       "1976",
+       "Unlimited (HWT)",
+       "Frank Leach",
+       "3rd"
+      ],
+      [
+       "1977",
+       "155",
+       "Jim Little",
+       "3rd"
+      ],
+      [
+       "1978",
+       "119",
+       "Mike Anderson",
+       "3rd"
+      ],
+      [
+       "1978",
+       "138",
+       "Mark Rix",
+       "2nd"
+      ],
+      [
+       "1979",
+       "119",
+       "Denny Boston",
+       "1st"
+      ],
+      [
+       "1979",
+       "132",
+       "Matt Rix",
+       "3rd"
+      ],
+      [
+       "1980",
+       "119",
+       "Denny Boston",
+       "1st"
+      ],
+      [
+       "1980",
+       "132",
+       "Dale Becker",
+       "3rd"
+      ],
+      [
+       "1981",
+       "145",
+       "Matt Rix",
+       "3rd"
+      ],
+      [
+       "1983",
+       "145",
+       "Myles Moriarty",
+       "1st"
+      ],
+      [
+       "1985",
+       "98",
+       "Dave McKittrick",
+       "2nd"
+      ],
+      [
+       "1987",
+       "98",
+       "Scott Dixon",
+       "3rd"
+      ],
+      [
+       "1987",
+       "105",
+       "Jason Parent",
+       "4th"
+      ],
+      [
+       "1987",
+       "112",
+       "Todd Hughes",
+       "2nd"
+      ],
+      [
+       "1987",
+       "145",
+       "Jeff Goodwin",
+       "2nd"
+      ],
+      [
+       "1988",
+       "103",
+       "Brian Jacques",
+       "4th"
+      ],
+      [
+       "1988",
+       "119",
+       "Todd Hughes",
+       "1st"
+      ],
+      [
+       "1988",
+       "145",
+       "Shane May",
+       "1st"
+      ],
+      [
+       "1988",
+       "152",
+       "Fred Ricketts",
+       "3rd"
+      ],
+      [
+       "1988",
+       "171",
+       "Abel Schultze",
+       "2nd"
+      ],
+      [
+       "1989",
+       "103",
+       "Brian Jacques",
+       "2nd"
+      ],
+      [
+       "1989",
+       "125",
+       "Peter Fontaine",
+       "2nd"
+      ],
+      [
+       "1989",
+       "130",
+       "Todd Hughes",
+       "3rd"
+      ],
+      [
+       "1989",
+       "145",
+       "Scott Dixon",
+       "4th"
+      ],
+      [
+       "1989",
+       "160",
+       "Fred Ricketts",
+       "1st"
+      ],
+      [
+       "1989",
+       "189",
+       "Abel Schultze",
+       "1st"
+      ],
+      [
+       "1990",
+       "112",
+       "Brian Jacques",
+       "2nd"
+      ],
+      [
+       "1990",
+       "125",
+       "Todd Hughes",
+       "2nd"
+      ],
+      [
+       "1990",
+       "160",
+       "John Oullette",
+       "2nd"
+      ],
+      [
+       "1990",
+       "171",
+       "Scott Dixon",
+       "4th"
+      ],
+      [
+       "1990",
+       "275",
+       "Abel Schultze",
+       "1st"
+      ],
+      [
+       "1991",
+       "119",
+       "Brian Jacques",
+       "4th"
+      ],
+      [
+       "1991",
+       "140",
+       "Kevin Moriarty",
+       "4th"
+      ],
+      [
+       "1991",
+       "145",
+       "Corey Grogan",
+       "4th"
+      ],
+      [
+       "1991",
+       "160",
+       "Todd Donhauser",
+       "4th"
+      ],
+      [
+       "1991",
+       "171",
+       "Ben Farrington",
+       "4th"
+      ],
+      [
+       "1992",
+       "135",
+       "Matt Comeau",
+       "3rd"
+      ],
+      [
+       "1992",
+       "152",
+       "Travis Moore",
+       "2nd"
+      ],
+      [
+       "1992",
+       "160",
+       "Todd Donhauser",
+       "3rd"
+      ],
+      [
+       "1993",
+       "103",
+       "Nolan Griffin",
+       "3rd"
+      ],
+      [
+       "1993",
+       "112",
+       "Keith Parent",
+       "1st"
+      ],
+      [
+       "1993",
+       "135",
+       "Zach Donhauser",
+       "2nd"
+      ],
+      [
+       "1993",
+       "140",
+       "Tom Mousol",
+       "3rd"
+      ],
+      [
+       "1993",
+       "145",
+       "Matt Comeau",
+       "1st"
+      ],
+      [
+       "1993",
+       "152",
+       "Travis Moore",
+       "1st"
+      ],
+      [
+       "1993",
+       "160",
+       "Todd Donhauser",
+       "1st"
+      ],
+      [
+       "1993",
+       "171",
+       "John Short",
+       "4th"
+      ],
+      [
+       "1993",
+       "275",
+       "John Caruso",
+       "3rd"
+      ],
+      [
+       "1994",
+       "119",
+       "Keith Parent",
+       "1st"
+      ],
+      [
+       "1994",
+       "140",
+       "Zach Donhauser",
+       "4th"
+      ],
+      [
+       "1994",
+       "189",
+       "John Short",
+       "1st"
+      ],
+      [
+       "1995",
+       "119",
+       "Chad Parent",
+       "2nd"
+      ],
+      [
+       "1995",
+       "125",
+       "Keith Parent",
+       "1st"
+      ],
+      [
+       "1995",
+       "135",
+       "Daric Buttrick",
+       "2nd"
+      ],
+      [
+       "1995",
+       "171",
+       "Josh Getchell",
+       "1st"
+      ],
+      [
+       "1996",
+       "103",
+       "Jake Demaris",
+       "1st"
+      ],
+      [
+       "1996",
+       "112",
+       "Craig Gould",
+       "3rd"
+      ],
+      [
+       "1996",
+       "130",
+       "Daric Buttrick",
+       "1st"
+      ],
+      [
+       "1996",
+       "140",
+       "Dustin Buttrick",
+       "3rd"
+      ],
+      [
+       "1996",
+       "189",
+       "John Ricker",
+       "3rd"
+      ],
+      [
+       "1996",
+       "215",
+       "Scott Holton",
+       "1st"
+      ],
+      [
+       "1997",
+       "103",
+       "Daryl Buttrick",
+       "1st"
+      ],
+      [
+       "1997",
+       "112",
+       "Jake Demaris",
+       "1st"
+      ],
+      [
+       "1997",
+       "119",
+       "Craig Gould",
+       "3rd"
+      ],
+      [
+       "1997",
+       "125",
+       "Justin Wheeler",
+       "4th"
+      ],
+      [
+       "1997",
+       "130",
+       "Jamie Bowen",
+       "4th"
+      ],
+      [
+       "1997",
+       "140",
+       "Daric Buttrick",
+       "1st"
+      ],
+      [
+       "1997",
+       "145",
+       "Dustin Buttrick",
+       "3rd"
+      ],
+      [
+       "1997",
+       "160",
+       "Scott McKenny",
+       "4th"
+      ],
+      [
+       "1997",
+       "171",
+       "Tom Whelan",
+       "3rd"
+      ],
+      [
+       "1997",
+       "215",
+       "Scott Holton",
+       "2nd"
+      ],
+      [
+       "1997",
+       "275",
+       "Andy Wright",
+       "1st"
+      ],
+      [
+       "1998",
+       "103",
+       "Dan Whelan",
+       "1st"
+      ],
+      [
+       "1998",
+       "112",
+       "Daryl Buttrick",
+       "1st"
+      ],
+      [
+       "1998",
+       "119",
+       "Jake Demaris",
+       "2nd"
+      ],
+      [
+       "1998",
+       "125",
+       "Craig Gould",
+       "2nd"
+      ],
+      [
+       "1998",
+       "130",
+       "Justin Wheeler",
+       "3rd"
+      ],
+      [
+       "1998",
+       "145",
+       "Greg Skafides",
+       "4th"
+      ],
+      [
+       "1998",
+       "160",
+       "Dustin Buttrick",
+       "1st"
+      ],
+      [
+       "1998",
+       "171",
+       "Tom Whelan",
+       "1st"
+      ],
+      [
+       "1998",
+       "189",
+       "Scott McKenny",
+       "4th"
+      ],
+      [
+       "1998",
+       "215",
+       "Scott Holton",
+       "1st"
+      ],
+      [
+       "1998",
+       "275",
+       "Andy Wright",
+       "1st"
+      ],
+      [
+       "1999",
+       "112",
+       "Pat Howard",
+       "1st"
+      ],
+      [
+       "1999",
+       "119",
+       "Daryl Buttrick",
+       "2nd"
+      ],
+      [
+       "1999",
+       "130",
+       "Jake Demaris",
+       "1st"
+      ],
+      [
+       "1999",
+       "135",
+       "Craig Gould",
+       "1st"
+      ],
+      [
+       "1999",
+       "140",
+       "Justin Wheeler",
+       "3rd"
+      ],
+      [
+       "1999",
+       "145",
+       "Greg Skafides",
+       "4th"
+      ],
+      [
+       "1999",
+       "152",
+       "Jamie Dolben",
+       "4th"
+      ],
+      [
+       "1999",
+       "160",
+       "Dustin Buttrick",
+       "1st"
+      ],
+      [
+       "1999",
+       "171",
+       "Tom Whelan",
+       "1st"
+      ],
+      [
+       "1999",
+       "215",
+       "Scott Holton",
+       "1st"
+      ],
+      [
+       "2000",
+       "119",
+       "Daryl Buttrick",
+       "1st"
+      ],
+      [
+       "2000",
+       "125",
+       "Pat Howard",
+       "4th"
+      ],
+      [
+       "2000",
+       "135",
+       "Dan Whelan",
+       "1st"
+      ],
+      [
+       "2000",
+       "152",
+       "Justin Wheeler",
+       "3rd"
+      ],
+      [
+       "2001",
+       "103",
+       "Jason Joy",
+       "4th"
+      ],
+      [
+       "2001",
+       "125",
+       "Pat Howard",
+       "1st"
+      ],
+      [
+       "2001",
+       "140",
+       "Dan Whelan",
+       "1st"
+      ],
+      [
+       "2001",
+       "189",
+       "Cody Lightfoot",
+       "3rd"
+      ],
+      [
+       "2001",
+       "275",
+       "Kyle Pietrowski",
+       "1st"
+      ],
+      [
+       "2002",
+       "130",
+       "Pat Howard",
+       "1st"
+      ],
+      [
+       "2002",
+       "140",
+       "Ben Conte",
+       "1st"
+      ],
+      [
+       "2002",
+       "145",
+       "Colby Lamson",
+       "4th"
+      ],
+      [
+       "2002",
+       "160",
+       "Noah Conte",
+       "3rd"
+      ],
+      [
+       "2002",
+       "189",
+       "Cody Lightfoot",
+       "1st"
+      ],
+      [
+       "2003",
+       "103",
+       "Anthony Moriarty",
+       "3rd"
+      ],
+      [
+       "2003",
+       "135",
+       "Greg Griffin",
+       "4th"
+      ],
+      [
+       "2003",
+       "145",
+       "Colby Lamson",
+       "1st"
+      ],
+      [
+       "2003",
+       "160",
+       "Tad Butterfield",
+       "3rd"
+      ],
+      [
+       "2003",
+       "171",
+       "Jon Brooks",
+       "2nd"
+      ],
+      [
+       "2004",
+       "103",
+       "Darren Allen",
+       "4th"
+      ],
+      [
+       "2004",
+       "112",
+       "Anthony Moriarty",
+       "2nd"
+      ],
+      [
+       "2004",
+       "119",
+       "Jake Smith",
+       "2nd"
+      ],
+      [
+       "2004",
+       "140",
+       "Greg Delisle",
+       "3rd"
+      ],
+      [
+       "2004",
+       "145",
+       "Colby Lamson",
+       "1st"
+      ],
+      [
+       "2004",
+       "152",
+       "Shane Holton",
+       "2nd"
+      ],
+      [
+       "2004",
+       "160",
+       "Tad Butterfield",
+       "1st"
+      ],
+      [
+       "2004",
+       "171",
+       "Jon Brooks",
+       "1st"
+      ],
+      [
+       "2004",
+       "215",
+       "Nathan Webster",
+       "3rd"
+      ],
+      [
+       "2005",
+       "103",
+       "Matt Rix",
+       "4th"
+      ],
+      [
+       "2005",
+       "119",
+       "Anthony Moriarty",
+       "2nd"
+      ],
+      [
+       "2005",
+       "125",
+       "Jon Hussey",
+       "1st"
+      ],
+      [
+       "2005",
+       "130",
+       "Deanna Rix",
+       "2nd"
+      ],
+      [
+       "2005",
+       "140",
+       "Greg Delisle",
+       "2nd"
+      ],
+      [
+       "2005",
+       "145",
+       "Colby Lamson",
+       "1st"
+      ],
+      [
+       "2005",
+       "160",
+       "Tad Butterfield",
+       "3rd"
+      ],
+      [
+       "2005",
+       "215",
+       "Nathan Webster",
+       "1st"
+      ],
+      [
+       "2006",
+       "112",
+       "Matt Rix",
+       "2nd"
+      ],
+      [
+       "2006",
+       "135",
+       "Jon Hussey",
+       "1st"
+      ],
+      [
+       "2006",
+       "160",
+       "Cody Loiselle",
+       "2nd"
+      ],
+      [
+       "2006",
+       "171",
+       "Garrett Cooley",
+       "2nd"
+      ],
+      [
+       "2007",
+       "130",
+       "Matt Rix",
+       "4th"
+      ],
+      [
+       "2007",
+       "152",
+       "Jon Hussey",
+       "1st"
+      ],
+      [
+       "2007",
+       "160",
+       "Cody Loiselle",
+       "2nd"
+      ],
+      [
+       "2008",
+       "103",
+       "Jake Rasque",
+       "3rd"
+      ],
+      [
+       "2008",
+       "112",
+       "Matt Jenkins",
+       "4th"
+      ],
+      [
+       "2008",
+       "145",
+       "Jim Demetricopolous",
+       "4th"
+      ],
+      [
+       "2008",
+       "160",
+       "Jon Hussey",
+       "1st"
+      ],
+      [
+       "2009",
+       "112",
+       "Jake Rasque",
+       "1st"
+      ],
+      [
+       "2010",
+       "103",
+       "Tyler Davidson",
+       "1st"
+      ],
+      [
+       "2010",
+       "112",
+       "Jake Rasque",
+       "1st"
+      ],
+      [
+       "2010",
+       "125",
+       "Nick Janes",
+       "3rd"
+      ],
+      [
+       "2010",
+       "285",
+       "Josh Perschy",
+       "3rd"
+      ],
+      [
+       "2011",
+       "103",
+       "Elliot Allen",
+       "3rd"
+      ],
+      [
+       "2011",
+       "112",
+       "Tyler Davidson",
+       "1st"
+      ],
+      [
+       "2011",
+       "119",
+       "Jake Rasque",
+       "1st"
+      ],
+      [
+       "2011",
+       "125",
+       "Will Bellottie",
+       "2nd"
+      ],
+      [
+       "2011",
+       "145",
+       "Dan Lizotte",
+       "4th"
+      ],
+      [
+       "2011",
+       "215",
+       "Nick Ricker",
+       "2nd"
+      ],
+      [
+       "2011",
+       "285",
+       "Josh Perschy",
+       "1st"
+      ],
+      [
+       "2012",
+       "106",
+       "Elliot Allen",
+       "2nd"
+      ],
+      [
+       "2012",
+       "113",
+       "Tyler Davidson",
+       "1st"
+      ],
+      [
+       "2012",
+       "126",
+       "Trevor Smith",
+       "2nd"
+      ],
+      [
+       "2012",
+       "132",
+       "Jackson Howarth",
+       "1st"
+      ],
+      [
+       "2012",
+       "138",
+       "Cody Hughes",
+       "1st"
+      ],
+      [
+       "2012",
+       "145",
+       "Nick Janes",
+       "1st"
+      ],
+      [
+       "2012",
+       "152",
+       "Luke Howarth",
+       "3rd"
+      ],
+      [
+       "2012",
+       "195",
+       "Jake Barrisano",
+       "3rd"
+      ],
+      [
+       "2012",
+       "285",
+       "Nick Ricker",
+       "2nd"
+      ],
+      [
+       "2013",
+       "106",
+       "Darren LaPointe",
+       "3rd"
+      ],
+      [
+       "2013",
+       "113",
+       "Elliot Allen",
+       "3rd"
+      ],
+      [
+       "2013",
+       "120",
+       "Tyler Davidson",
+       "1st"
+      ],
+      [
+       "2013",
+       "126",
+       "Will Bellottie",
+       "4th"
+      ],
+      [
+       "2013",
+       "132",
+       "Trevor Smith",
+       "1st"
+      ],
+      [
+       "2013",
+       "138",
+       "Nick Janes",
+       "1st"
+      ],
+      [
+       "2013",
+       "145",
+       "Jackson Howarth",
+       "1st"
+      ],
+      [
+       "2013",
+       "152",
+       "Cody Hughes",
+       "1st"
+      ],
+      [
+       "2013",
+       "160",
+       "Terence O&#x27;Brien",
+       "2nd"
+      ],
+      [
+       "2013",
+       "170",
+       "Luke Howarth",
+       "3rd"
+      ],
+      [
+       "2013",
+       "182",
+       "Brett Gerry",
+       "1st"
+      ],
+      [
+       "2014",
+       "106",
+       "Darren LaPointe",
+       "4th"
+      ],
+      [
+       "2014",
+       "113",
+       "Bradley Beaulieu",
+       "1st"
+      ],
+      [
+       "2014",
+       "120",
+       "Josh Marks",
+       "2nd"
+      ],
+      [
+       "2014",
+       "126",
+       "Eric Glidden",
+       "2nd"
+      ],
+      [
+       "2014",
+       "132",
+       "Killian Murphy",
+       "3rd"
+      ],
+      [
+       "2014",
+       "138",
+       "Sam Hebert",
+       "3rd"
+      ],
+      [
+       "2014",
+       "145",
+       "Shamus McManus",
+       "1st"
+      ],
+      [
+       "2014",
+       "152",
+       "Jackson Howarth",
+       "1st"
+      ],
+      [
+       "2014",
+       "160",
+       "Cody Hughes",
+       "1st"
+      ],
+      [
+       "2014",
+       "182",
+       "Brett Gerry",
+       "1st"
+      ],
+      [
+       "2015",
+       "106",
+       "Kyle Glidden",
+       "2nd"
+      ],
+      [
+       "2015",
+       "113",
+       "Matt Caverly",
+       "4th"
+      ],
+      [
+       "2015",
+       "126",
+       "Bradley Beaulieu",
+       "1st"
+      ],
+      [
+       "2015",
+       "132",
+       "Killian Murphy",
+       "1st"
+      ],
+      [
+       "2015",
+       "138",
+       "Eric Glidden",
+       "4th"
+      ],
+      [
+       "2015",
+       "145",
+       "Sam Hebert",
+       "3rd"
+      ],
+      [
+       "2015",
+       "152",
+       "Justin Stacey",
+       "3rd"
+      ],
+      [
+       "2015",
+       "160",
+       "Jackson Howarth",
+       "1st"
+      ],
+      [
+       "2015",
+       "170",
+       "Cody Hughes",
+       "1st"
+      ],
+      [
+       "2015",
+       "182",
+       "Brett Gerry",
+       "1st"
+      ],
+      [
+       "2015",
+       "195",
+       "Tyler Fife",
+       "3rd"
+      ],
+      [
+       "2016",
+       "113",
+       "Kyle Glidden",
+       "1st"
+      ],
+      [
+       "2016",
+       "126",
+       "Matt Caverly",
+       "4th"
+      ],
+      [
+       "2016",
+       "132",
+       "Bradley Beaulieu",
+       "1st"
+      ],
+      [
+       "2016",
+       "138",
+       "Aiden Whitis",
+       "1st"
+      ],
+      [
+       "2016",
+       "145",
+       "Eric Glidden",
+       "2nd"
+      ],
+      [
+       "2016",
+       "182",
+       "Justin Stacey",
+       "1st"
+      ],
+      [
+       "2017",
+       "106",
+       "Brandon Sadler",
+       "3rd"
+      ],
+      [
+       "2017",
+       "113",
+       "Liam Coomey",
+       "2nd"
+      ],
+      [
+       "2017",
+       "120",
+       "Matt Thompson",
+       "1st"
+      ],
+      [
+       "2017",
+       "126",
+       "Dave Spinney",
+       "2nd"
+      ],
+      [
+       "2017",
+       "132",
+       "Kyle Glidden",
+       "3rd"
+      ],
+      [
+       "2017",
+       "138",
+       "Bradley Beaulieu",
+       "1st"
+      ],
+      [
+       "2017",
+       "152",
+       "Matt Caverly",
+       "2nd"
+      ],
+      [
+       "2017",
+       "170",
+       "Dylan Strong",
+       "3rd"
+      ],
+      [
+       "2017",
+       "182",
+       "Austin Locke",
+       "3rd"
+      ],
+      [
+       "2017",
+       "195",
+       "James Thompson",
+       "1st"
+      ],
+      [
+       "2017",
+       "285",
+       "Zach Eastman",
+       "4th"
+      ],
+      [
+       "2018",
+       "113",
+       "Sean Moriarty",
+       "3rd"
+      ],
+      [
+       "2018",
+       "120",
+       "Carsen Goodwin",
+       "3rd"
+      ],
+      [
+       "2018",
+       "126",
+       "Liam Coomey",
+       "1st"
+      ],
+      [
+       "2018",
+       "132",
+       "Matt Thompson",
+       "4th"
+      ],
+      [
+       "2018",
+       "138",
+       "Dave Spinney",
+       "1st"
+      ],
+      [
+       "2018",
+       "170",
+       "Dylan Strong",
+       "2nd"
+      ],
+      [
+       "2018",
+       "195",
+       "James Thompson",
+       "3rd"
+      ],
+      [
+       "2019",
+       "120",
+       "Sean Moriarty",
+       "2nd"
+      ],
+      [
+       "2019",
+       "126",
+       "Carsen Goodwin",
+       "3rd"
+      ],
+      [
+       "2019",
+       "132",
+       "Ayden McElhinney-Rix",
+       "3rd"
+      ],
+      [
+       "2019",
+       "138",
+       "Liam Coomey",
+       "3rd"
+      ],
+      [
+       "2019",
+       "152",
+       "Dave Spinney",
+       "1st"
+      ],
+      [
+       "2020",
+       "126",
+       "Sean Moriarty",
+       "2nd"
+      ],
+      [
+       "2020",
+       "138",
+       "Carsen Goodwin",
+       "1st"
+      ],
+      [
+       "2020",
+       "152",
+       "Colby Isabelle",
+       "1st"
+      ],
+      [
+       "2020",
+       "285",
+       "Zach Mercier",
+       "2nd"
+      ],
+      [
+       "2023",
+       "145",
+       "Cody Bubier",
+       "3rd"
+      ],
+      [
+       "2024",
+       "106",
+       "Kylan Berry (T)",
+       "1st"
+      ],
+      [
+       "2024",
+       "150",
+       "Cody Bubier",
+       "2nd"
+      ],
+      [
+       "2024",
+       "157",
+       "Jack Anderson",
+       "4th"
+      ],
+      [
+       "2025",
+       "113",
+       "Kylan Berry (T)",
+       "1st"
+      ],
+      [
+       "2025",
+       "132",
+       "Rogan Boisvert",
+       "3rd"
+      ],
+      [
+       "2025",
+       "157",
+       "Cody Bubier",
+       "1st"
+      ],
+      [
+       "2025",
+       "165",
+       "Jack Anderson",
+       "2nd"
+      ],
+      [
+       "2025",
+       "285",
+       "Jacob Brengolini (T)",
+       "2nd"
+      ],
+      [
+       "2026",
+       "138",
+       "Rogan Boisvert",
+       "4th"
+      ],
+      [
+       "2026",
+       "157",
+       "Noah Goodwin",
+       "4th"
+      ],
+      [
+       "2026",
+       "175",
+       "Seamus Berry (T)",
+       "3rd"
+      ],
+      [
+       "2026",
+       "285",
+       "Jacob Brengolini (T)",
+       "2nd"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Every Hawk who placed at the state meet, by year. Years with no placers on record are not listed. (T) marks Traip Academy wrestlers."
+    }
+   ]
+  },
+  {
+   "title": "Team state champions",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Year",
+      "Class",
+      "Points"
+     ],
+     "rows": [
+      [
+       "1989",
+       "B",
+       "—"
+      ],
+      [
+       "1993",
+       "B",
+       "—"
+      ],
+      [
+       "1997",
+       "B",
+       "—"
+      ],
+      [
+       "1999",
+       "B",
+       "188.5"
+      ],
+      [
+       "2012",
+       "A",
+       "167"
+      ],
+      [
+       "2013",
+       "A",
+       "201"
+      ],
+      [
+       "2014",
+       "A",
+       "179"
+      ],
+      [
+       "2015",
+       "A",
+       "183"
+      ],
+      [
+       "2017",
+       "A",
+       "184"
+      ],
+      [
+       "2018",
+       "A",
+       "117"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "John Pelletier Outstanding Wrestler Award",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Year",
+      "Class",
+      "Weight",
+      "Wrestler"
+     ],
+     "rows": [
+      [
+       "2001",
+       "A",
+       "140",
+       "Dan Whelan"
+      ],
+      [
+       "2012",
+       "A",
+       "138",
+       "Cody Hughes"
+      ],
+      [
+       "2014",
+       "A",
+       "145",
+       "Shamus McManus"
+      ],
+      [
+       "2015",
+       "A",
+       "160",
+       "Jackson Howarth"
+      ],
+      [
+       "2017",
+       "A",
+       "138",
+       "Bradley Beaulieu"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "group": "All-State / New England Qualifier"
+  },
+  {
+   "title": "All-State qualifier champions",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Year",
+      "Weight",
+      "Wrestler"
+     ],
+     "rows": [
+      [
+       "2014",
+       "152",
+       "Jackson Howarth"
+      ],
+      [
+       "2014",
+       "160",
+       "Cody Hughes"
+      ],
+      [
+       "2014",
+       "182",
+       "Brett Gerry"
+      ],
+      [
+       "2015",
+       "126",
+       "Bradley Beaulieu"
+      ],
+      [
+       "2015",
+       "152",
+       "Justin Stacey"
+      ],
+      [
+       "2015",
+       "160",
+       "Jackson Howarth"
+      ],
+      [
+       "2015",
+       "170",
+       "Cody Hughes"
+      ],
+      [
+       "2016",
+       "132",
+       "Bradley Beaulieu"
+      ],
+      [
+       "2016",
+       "182",
+       "Justin Stacey"
+      ],
+      [
+       "2017",
+       "138",
+       "Bradley Beaulieu"
+      ],
+      [
+       "2019",
+       "132",
+       "Aydin Rix-McElhinney"
+      ],
+      [
+       "2020",
+       "152",
+       "Colby Isabelle"
+      ],
+      [
+       "2024",
+       "106",
+       "Kylan Berry (T)"
+      ],
+      [
+       "2025",
+       "113",
+       "Kylan Berry (T)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "All-State qualifier placers",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Year",
+      "Weight",
+      "Wrestler",
+      "Place"
+     ],
+     "rows": [
+      [
+       "2014",
+       "106",
+       "Darren LaPointe",
+       "2nd"
+      ],
+      [
+       "2014",
+       "113",
+       "Bradley Beaulieu",
+       "2nd"
+      ],
+      [
+       "2014",
+       "120",
+       "Josh Marks",
+       "2nd"
+      ],
+      [
+       "2014",
+       "152",
+       "Jackson Howarth",
+       "1st"
+      ],
+      [
+       "2014",
+       "160",
+       "Cody Hughes",
+       "1st"
+      ],
+      [
+       "2014",
+       "182",
+       "Brett Gerry",
+       "1st"
+      ],
+      [
+       "2015",
+       "106",
+       "Kyle Glidden",
+       "2nd"
+      ],
+      [
+       "2015",
+       "113",
+       "Matt Caverly",
+       "3rd"
+      ],
+      [
+       "2015",
+       "126",
+       "Bradley Beaulieu",
+       "1st"
+      ],
+      [
+       "2015",
+       "145",
+       "Sam Hebert",
+       "4th"
+      ],
+      [
+       "2015",
+       "152",
+       "Justin Stacey",
+       "1st"
+      ],
+      [
+       "2015",
+       "160",
+       "Jackson Howarth",
+       "1st"
+      ],
+      [
+       "2015",
+       "170",
+       "Cody Hughes",
+       "1st"
+      ],
+      [
+       "2015",
+       "182",
+       "Brett Gerry",
+       "2nd"
+      ],
+      [
+       "2016",
+       "113",
+       "Kyle Glidden",
+       "2nd"
+      ],
+      [
+       "2016",
+       "132",
+       "Bradley Beaulieu",
+       "1st"
+      ],
+      [
+       "2016",
+       "138",
+       "Aiden Whitis",
+       "2nd"
+      ],
+      [
+       "2016",
+       "145",
+       "Eric Glidden",
+       "4th"
+      ],
+      [
+       "2016",
+       "182",
+       "Justin Stacey",
+       "1st"
+      ],
+      [
+       "2017",
+       "113",
+       "Liam Coomey",
+       "2nd"
+      ],
+      [
+       "2017",
+       "126",
+       "David Spinney",
+       "3rd"
+      ],
+      [
+       "2017",
+       "132",
+       "Kyle Glidden",
+       "3rd"
+      ],
+      [
+       "2017",
+       "138",
+       "Bradley Beaulieu",
+       "1st"
+      ],
+      [
+       "2017",
+       "152",
+       "Matt Caverly",
+       "3rd"
+      ],
+      [
+       "2017",
+       "170",
+       "Dylan Strong",
+       "3rd"
+      ],
+      [
+       "2017",
+       "195",
+       "James Thompson",
+       "3rd"
+      ],
+      [
+       "2018",
+       "113",
+       "Sean Moriarty",
+       "4th"
+      ],
+      [
+       "2018",
+       "120",
+       "Carsen Goodwin",
+       "4th"
+      ],
+      [
+       "2018",
+       "126",
+       "Liam Coomey",
+       "2nd"
+      ],
+      [
+       "2018",
+       "138",
+       "David Spinney",
+       "2nd"
+      ],
+      [
+       "2018",
+       "170",
+       "Dylan Strong",
+       "2nd"
+      ],
+      [
+       "2019",
+       "120",
+       "Sean Moriarty",
+       "2nd"
+      ],
+      [
+       "2019",
+       "126",
+       "Carsen Goodwin",
+       "3rd"
+      ],
+      [
+       "2019",
+       "132",
+       "Aydin Rix-McElhinney",
+       "1st"
+      ],
+      [
+       "2019",
+       "152",
+       "David Spinney",
+       "2nd"
+      ],
+      [
+       "2020",
+       "126",
+       "Sean Moriarty",
+       "2nd"
+      ],
+      [
+       "2020",
+       "138",
+       "Carsen Goodwin",
+       "2nd"
+      ],
+      [
+       "2020",
+       "152",
+       "Colby Isabelle",
+       "1st"
+      ],
+      [
+       "2023",
+       "145",
+       "Cody Bubier",
+       "4th"
+      ],
+      [
+       "2024",
+       "106",
+       "Kylan Berry (T)",
+       "1st"
+      ],
+      [
+       "2024",
+       "150",
+       "Cody Bubier",
+       "4th"
+      ],
+      [
+       "2025",
+       "113",
+       "Kylan Berry (T)",
+       "1st"
+      ],
+      [
+       "2025",
+       "132",
+       "Rogan Boisvert",
+       "4th"
+      ],
+      [
+       "2025",
+       "157",
+       "Cody Bubier",
+       "2nd"
+      ],
+      [
+       "2026",
+       "285",
+       "Jacob Brengolini",
+       "2nd"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dennis Bishop Outstanding Wrestler Award",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Year",
+      "Weight",
+      "Wrestler"
+     ],
+     "rows": [
+      [
+       "2015",
+       "170",
+       "Cody Hughes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "All-State team results",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Year",
+      "Team score",
+      "Place"
+     ],
+     "rows": [
+      [
+       "2025",
+       "52",
+       "4th"
+      ],
+      [
+       "2026",
+       "22",
+       "18th"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "text": "2025 is the first year a team score was kept."
+    }
+   ]
+  },
+  {
+   "group": "New England championships"
+  },
+  {
+   "title": "New England placers",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Year",
+      "Weight",
+      "Wrestler",
+      "Finish"
+     ],
+     "rows": [
+      [
+       "1999",
+       "160",
+       "Dustin Buttrick",
+       "2nd"
+      ],
+      [
+       "1999",
+       "171",
+       "Tom Whelan",
+       "3rd"
+      ],
+      [
+       "2000",
+       "119",
+       "Daryl Buttrick",
+       "6th"
+      ],
+      [
+       "2000",
+       "135",
+       "Dan Whelan",
+       "4th"
+      ],
+      [
+       "2001",
+       "125",
+       "Pat Howard",
+       "5th"
+      ],
+      [
+       "2001",
+       "140",
+       "Dan Whelan",
+       "4th"
+      ],
+      [
+       "2002",
+       "130",
+       "Pat Howard",
+       "6th"
+      ],
+      [
+       "2003",
+       "122",
+       "Deanna Rix",
+       "1st (Girls Division)"
+      ],
+      [
+       "2004",
+       "128",
+       "Deanna Rix",
+       "1st (Girls Division)"
+      ],
+      [
+       "2005",
+       "125",
+       "Jon Hussey",
+       "5th"
+      ],
+      [
+       "2007",
+       "152",
+       "Jon Hussey",
+       "6th"
+      ],
+      [
+       "2012",
+       "138",
+       "Cody Hughes",
+       "5th"
+      ],
+      [
+       "2013",
+       "152",
+       "Cody Hughes",
+       "3rd"
+      ],
+      [
+       "2014",
+       "113",
+       "Bradley Beaulieu",
+       "6th"
+      ],
+      [
+       "2014",
+       "152",
+       "Jackson Howarth",
+       "5th"
+      ],
+      [
+       "2014",
+       "160",
+       "Cody Hughes",
+       "2nd"
+      ],
+      [
+       "2015",
+       "126",
+       "Bradley Beaulieu",
+       "2nd"
+      ],
+      [
+       "2015",
+       "160",
+       "Jackson Howarth",
+       "5th"
+      ],
+      [
+       "2015",
+       "170",
+       "Cody Hughes",
+       "3rd"
+      ],
+      [
+       "2016",
+       "132",
+       "Bradley Beaulieu",
+       "3rd"
+      ],
+      [
+       "2017",
+       "138",
+       "Bradley Beaulieu",
+       "1st"
+      ],
+      [
+       "2024",
+       "106",
+       "Kylan Berry (T)",
+       "6th"
+      ],
+      [
+       "2025",
+       "100",
+       "Kelsie Strong",
+       "3rd (Girls Division)"
+      ],
+      [
+       "2025",
+       "113",
+       "Kylan Berry (T)",
+       "2nd"
+      ],
+      [
+       "2026",
+       "107",
+       "Kelsie Strong",
+       "5th (Girls Division)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "New England team results",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Year",
+      "Place",
+      "Points"
+     ],
+     "rows": [
+      [
+       "1999",
+       "7th",
+       "39"
+      ],
+      [
+       "2000",
+       "T-21st",
+       "22"
+      ],
+      [
+       "2001",
+       "20th",
+       "23"
+      ],
+      [
+       "2002",
+       "T-42nd",
+       "11"
+      ],
+      [
+       "2004",
+       "T-80th",
+       "2"
+      ],
+      [
+       "2005",
+       "44th",
+       "12.5"
+      ],
+      [
+       "2006",
+       "T-75th",
+       "3"
+      ],
+      [
+       "2007",
+       "T-56th",
+       "9"
+      ],
+      [
+       "2009",
+       "T-106th",
+       "4"
+      ],
+      [
+       "2010",
+       "T-120th",
+       "2"
+      ],
+      [
+       "2011",
+       "T-96th",
+       "4"
+      ],
+      [
+       "2012",
+       "T-27th",
+       "24"
+      ],
+      [
+       "2013",
+       "16th",
+       "30"
+      ],
+      [
+       "2014",
+       "T-6th",
+       "55"
+      ],
+      [
+       "2015",
+       "4th",
+       "55"
+      ],
+      [
+       "2016",
+       "T-24th",
+       "29"
+      ],
+      [
+       "2017",
+       "20th",
+       "30"
+      ],
+      [
+       "2018",
+       "T-82nd",
+       "8"
+      ],
+      [
+       "2019",
+       "T-81st",
+       "7"
+      ],
+      [
+       "2020",
+       "T-107th",
+       "4"
+      ],
+      [
+       "2024",
+       "T-60th",
+       "12"
+      ],
+      [
+       "2025",
+       "31st",
+       "22"
+      ],
+      [
+       "2026",
+       "T-81st",
+       "7"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Girls team results"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Year",
+      "Place",
+      "Points"
+     ],
+     "rows": [
+      [
+       "2025",
+       "T-34th",
+       "18"
+      ],
+      [
+       "2026",
+       "T-53rd",
+       "13"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "New England champions",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Year",
+      "Weight",
+      "Wrestler"
+     ],
+     "rows": [
+      [
+       "2003",
+       "122",
+       "Deanna Rix (Girls Division)"
+      ],
+      [
+       "2004",
+       "128",
+       "Deanna Rix (Girls Division)"
+      ],
+      [
+       "2017",
+       "138",
+       "Bradley Beaulieu"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "group": "National honors and awards"
+  },
+  {
+   "title": "All-Americans",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Year",
+      "Weight",
+      "Wrestler",
+      "Finish",
+      "Tournament"
+     ],
+     "rows": [
+      [
+       "1990",
+       "189",
+       "Abel Schultze",
+       "6th",
+       "NHSCA Nationals"
+      ],
+      [
+       "1998",
+       "Unlimited",
+       "Andy Wright",
+       "6th",
+       "NHSCA Nationals"
+      ],
+      [
+       "2002",
+       "123.5",
+       "Deanna Rix",
+       "1st",
+       "Fargo (Womens Freestyle)"
+      ],
+      [
+       "2003",
+       "123.5",
+       "Deanna Rix",
+       "3rd",
+       "Fargo (Womens Freestyle)"
+      ],
+      [
+       "2004",
+       "128",
+       "Deanna Rix",
+       "1st",
+       "Fargo (Womens Freestyle)"
+      ],
+      [
+       "2005",
+       "128",
+       "Deanna Rix",
+       "1st",
+       "Fargo (Womens Freestyle)"
+      ],
+      [
+       "2012",
+       "138",
+       "Cody Hughes",
+       "4th",
+       "NHSCA Freshman Nationals"
+      ],
+      [
+       "2013",
+       "152",
+       "Cody Hughes",
+       "1st",
+       "NHSCA Sophomore Nationals"
+      ],
+      [
+       "2014",
+       "152",
+       "Cody Hughes",
+       "3rd",
+       "NHSCA Junior Nationals"
+      ],
+      [
+       "2015",
+       "160",
+       "Cody Hughes",
+       "3rd",
+       "NHSCA Senior Nationals"
+      ],
+      [
+       "2014",
+       "113",
+       "Bradley Beaulieu",
+       "7th",
+       "NHSCA Freshman Nationals"
+      ],
+      [
+       "2015",
+       "126",
+       "Bradley Beaulieu",
+       "4th",
+       "NHSCA Sophomore Nationals"
+      ],
+      [
+       "2016",
+       "126",
+       "Bradley Beaulieu",
+       "3rd",
+       "NHSCA Junior Nationals"
+      ],
+      [
+       "2017",
+       "132",
+       "Bradley Beaulieu",
+       "2nd",
+       "NHSCA Senior Nationals"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dave Schultz High School Excellence Award",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Year",
+      "Wrestler"
+     ],
+     "rows": [
+      [
+       "1997",
+       "Daric Buttrick"
+      ],
+      [
+       "2000",
+       "Daryl Buttrick"
+      ],
+      [
+       "2001",
+       "Daniel Whelan"
+      ],
+      [
+       "2015",
+       "Cody Hughes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Team awards"
+  },
+  {
+   "title": "Outstanding Wrestler, 1984 to 2025",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Year",
+      "Wrestler"
+     ],
+     "rows": [
+      [
+       "1984",
+       "David McKittrick"
+      ],
+      [
+       "1985",
+       "Jamie Thompson"
+      ],
+      [
+       "1986",
+       "Tom Howarth"
+      ],
+      [
+       "1987",
+       "Todd Hughes"
+      ],
+      [
+       "1988",
+       "Shane May"
+      ],
+      [
+       "1989",
+       "Fred Ricketts"
+      ],
+      [
+       "1990",
+       "Abel Schultze"
+      ],
+      [
+       "1991",
+       "Brian Jacques"
+      ],
+      [
+       "1992",
+       "Travis Moore"
+      ],
+      [
+       "1993",
+       "Todd Donhauser"
+      ],
+      [
+       "1994",
+       "Keith Parent"
+      ],
+      [
+       "1995",
+       "Keith Parent"
+      ],
+      [
+       "1996",
+       "Daric Buttrick"
+      ],
+      [
+       "1997",
+       "Daric Buttrick"
+      ],
+      [
+       "1998",
+       "Andy Wright"
+      ],
+      [
+       "1999",
+       "Dustin Buttrick"
+      ],
+      [
+       "2000",
+       "Daryl Buttrick"
+      ],
+      [
+       "2001",
+       "Dan Whelan"
+      ],
+      [
+       "2002",
+       "Pat Howard"
+      ],
+      [
+       "2003",
+       "Jon Brooks"
+      ],
+      [
+       "2004",
+       "Jon Brooks"
+      ],
+      [
+       "2005",
+       "Greg DeLile"
+      ],
+      [
+       "2006",
+       "Garrett Cooley"
+      ],
+      [
+       "2007",
+       "John Hussey"
+      ],
+      [
+       "2008",
+       "Jim Demetricopolous"
+      ],
+      [
+       "2009",
+       "Jake Rasque"
+      ],
+      [
+       "2012",
+       "Cody Hughes"
+      ],
+      [
+       "2013",
+       "Tyler Davidson"
+      ],
+      [
+       "2014",
+       "Cody Hughes"
+      ],
+      [
+       "2015",
+       "Cody Hughes and Brad Beaulieu"
+      ],
+      [
+       "2016",
+       "Brad Beaulieu"
+      ],
+      [
+       "2017",
+       "Brad Beaulieu"
+      ],
+      [
+       "2018",
+       "David Spinney"
+      ],
+      [
+       "2020",
+       "Colby Isabelle"
+      ],
+      [
+       "2022",
+       "Aidan Hashem"
+      ],
+      [
+       "2023",
+       "Cody Bubier"
+      ],
+      [
+       "2024",
+       "Kylan Berry"
+      ],
+      [
+       "2025",
+       "Kylan Berry"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Annual team awards, 2021-22 to 2025-26",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Season",
+      "Outstanding",
+      "Most valuable",
+      "Most improved (year over year)",
+      "Most improved (in season)",
+      "Rookie of the year",
+      "Coaches award",
+      "Most dedicated",
+      "Iron Hawk",
+      "Quickest pin",
+      "Most pins"
+     ],
+     "rows": [
+      [
+       "2021-22",
+       "Aidan Hashem",
+       "—",
+       "—",
+       "Drew Webber",
+       "—",
+       "Seth Goodwin",
+       "Quinn Campbell",
+       "—",
+       "Aidan Hashem",
+       "Aidan Hashem (12)"
+      ],
+      [
+       "2022-23",
+       "Cody Bubier",
+       "—",
+       "Jack Anderson",
+       "—",
+       "Rogan Boisvert",
+       "Andrew Ryan",
+       "Seth Goodwin",
+       "—",
+       "Aidan Hashem (:07)",
+       "Cody Bubier (23)"
+      ],
+      [
+       "2023-24",
+       "Kylan Berry",
+       "Cody Bubier",
+       "Seth Goodwin",
+       "Andrew Gilman",
+       "Jacob Brengolini",
+       "Kelsie Strong",
+       "Roman Sylvester",
+       "Jack Anderson",
+       "Andrew Ryan (:09)",
+       "Kylan Berry (32)"
+      ],
+      [
+       "2024-25",
+       "Kylan Berry",
+       "Kelsie Strong",
+       "Jacob Brengolini",
+       "Savannah Chapman",
+       "Noah Goodwin",
+       "Colby Raeside",
+       "Jack Anderson",
+       "Rogan Boisvert",
+       "Jacob Brengolini  / Seamus Berry (:10)",
+       "Cody Bubier (38)"
+      ],
+      [
+       "2025-26",
+       "Kelsie Strong",
+       "Jacob Brengolini",
+       "Colby Raeside",
+       "Eowyn Edelman",
+       "Mason Theriault",
+       "Savannah Chapman",
+       "Rogan Boisvert",
+       "Liam Wyman",
+       "Jacob Brengolini (:09)",
+       "Jacob Brengolini (35)"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "intro_note": "Tap a heading to open the full lists, compiled from the Marshwood Historical Results record book. (T) marks Traip Academy wrestlers.",
+ "source": "Source: Marshwood Historical Results record book maintained by the Marshwood wrestling program, with additional context from <a href=\"https://www.casciac.org/pdfs/CNESSPAWrestlingProgram2023.pdf\" rel=\"noopener\" target=\"_blank\">CIAC</a>, <a href=\"https://www.bangordailynews.com/2018/02/18/sports/marshwood-overcomes-adversity-to-claim-6th-state-wrestling-title-in-7-years/\" rel=\"noopener\" target=\"_blank\">Bangor Daily News</a> and <a href=\"https://sports.yahoo.com/articles/marshwood-hall-fame-induct-11-180533411.html\" rel=\"noopener\" target=\"_blank\">Seacoastonline</a>."
+}
