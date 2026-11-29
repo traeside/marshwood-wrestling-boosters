@@ -100,6 +100,15 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:
 .bdcards{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
 .bd .nm{font:700 1.15rem "Barlow Condensed";color:var(--maroon);margin:2px 0 8px;letter-spacing:.02em}
 .bd.tba .nm{color:#8b7f9d;font-weight:600}
+.staff{display:flex;gap:40px;flex-wrap:wrap;margin:28px 0 8px}
+.staff span{display:block;font:700 13px "Barlow Condensed";text-transform:uppercase;letter-spacing:.14em;color:#5a4d73}
+.staff b{font:700 1.5rem "Barlow Condensed";color:var(--maroon)}
+.roster{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:0;border:2px solid var(--ink);background:#f4f0fb}
+.roster li{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid #d9cde7;border-right:1px solid #d9cde7}
+.roster .rn{font:700 1.15rem "Barlow Condensed";letter-spacing:.02em;flex:1}
+.roster .rg{font-size:.85rem;color:#5a4d73}
+.roster .ct{font:700 11px "Barlow Condensed";text-transform:uppercase;letter-spacing:.12em;background:var(--maroon);color:#fff;padding:2px 7px}
+.roster li.cap{background:#e3d8f5}
 .fund{background:var(--maroon);color:#fff}
 .fund h2{color:var(--gold)}
 .cal{display:grid;grid-template-columns:1.1fr .9fr;gap:24px 48px;align-items:start}
@@ -256,8 +265,31 @@ document.getElementById("gf").addEventListener("submit",async function(e){e.prev
 </div></section>
 
 <section id="roster" style="background:#ece6f7"><div class="wrap">
-<h2>2026-27 roster</h2>
-<p class="note" style="font-size:1.1rem">Our current roster of Marshwood High School and Traip Academy wrestlers is coming soon. Check back or follow the team on <a href="https://www.instagram.com/marshwood.v.wrestling/" target="_blank" rel="noopener">Instagram</a>.</p>
+<h2>2026-27 varsity roster</h2>
+<p class="lede" style="max-width:640px">Our Marshwood and Traip Academy varsity wrestlers. Team captains are Liam Wyman and Colby Raeside.</p>
+<div class="staff"><div><span>Head coach</span><b>Luke Howarth</b></div><div><span>Assistant coaches</span><b>Jackson Howarth, Aaron Wolfgang, Tom Howarth</b></div></div>
+<ul class="roster">
+<li class=""><span class="rn">Braylin Miller</span><span class="rg">Grade 11</span></li>
+<li class=""><span class="rn">Brianna Rivera</span><span class="rg">Grade 11</span></li>
+<li class=""><span class="rn">Clara Eager</span><span class="rg">Grade 10</span></li>
+<li class="cap"><span class="rn">Colby Raeside</span><span class="ct">Captain</span><span class="rg">Grade 11</span></li>
+<li class=""><span class="rn">Emmalyn Piattoni</span><span class="rg">Grade 11</span></li>
+<li class=""><span class="rn">Eowyn Edelman</span><span class="rg">Grade 10</span></li>
+<li class=""><span class="rn">Foster Merrill</span><span class="rg">Grade 11</span></li>
+<li class=""><span class="rn">Hayden Hussey</span><span class="rg">Grade 10</span></li>
+<li class=""><span class="rn">James O&#x27;Halloran</span><span class="rg">Grade 11</span></li>
+<li class=""><span class="rn">Jon Buttrick</span><span class="rg">Grade 11</span></li>
+<li class=""><span class="rn">Karl Rhodes</span><span class="rg">Grade 11</span></li>
+<li class="cap"><span class="rn">Liam Wyman</span><span class="ct">Captain</span><span class="rg">Grade 12</span></li>
+<li class=""><span class="rn">Lilli Maynard</span><span class="rg">Grade 11</span></li>
+<li class=""><span class="rn">Logan Fregeau</span><span class="rg">Grade 11</span></li>
+<li class=""><span class="rn">Mason Theriault</span><span class="rg">Grade 10</span></li>
+<li class=""><span class="rn">Nico</span><span class="rg">Grade 11</span></li>
+<li class=""><span class="rn">Noah Goodwin</span><span class="rg">Grade 11</span></li>
+<li class=""><span class="rn">Nolan Stutts</span><span class="rg">Grade 11</span></li>
+<li class=""><span class="rn">Vincent Gobbi</span><span class="rg">Grade 11</span></li>
+</ul>
+<p class="note">Roster is subject to change. Follow the team on <a href="https://www.instagram.com/marshwood.v.wrestling/" target="_blank" rel="noopener">Instagram</a> for updates.</p>
 </div></section>
 
 <section id="schedule"><div class="wrap">
