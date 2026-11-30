@@ -1,0 +1,224 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Marshwood Wrestling Boosters//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Marshwood Wrestling 2026-27
+X-WR-TIMEZONE:America/New_York
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:mw-2026-12-02-deeringwells@marshwoodwrestling.app
+DTSTAMP:20261130T135300Z
+DTSTART;TZID=America/New_York:20261202T170000
+DTEND;TZID=America/New_York:20261202T193000
+SUMMARY:Marshwood Wrestling: Deering / Wells (home)
+LOCATION:Marshwood
+DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
+ woodwrestling.app/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:mw-2026-12-05-sullivanduals@marshwoodwrestling.app
+DTSTAMP:20261130T135300Z
+DTSTART;TZID=America/New_York:20261205T093000
+DTEND;TZID=America/New_York:20261205T153000
+SUMMARY:Marshwood Wrestling: Sullivan Duals
+LOCATION:York
+DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
+ woodwrestling.app/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:mw-2026-12-09-fryeburgbiddefordthornton@marshwoodwrestling.app
+DTSTAMP:20261130T135300Z
+DTSTART;TZID=America/New_York:20261209T170000
+DTEND;TZID=America/New_York:20261209T193000
+SUMMARY:Marshwood Wrestling: Fryeburg / Biddeford / Thornton
+LOCATION:Thornton Academy
+DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
+ woodwrestling.app/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:mw-2026-12-12-tigertournament@marshwoodwrestling.app
+DTSTAMP:20261130T135300Z
+DTSTART;TZID=America/New_York:20261212T093000
+DTEND;TZID=America/New_York:20261212T153000
+SUMMARY:Marshwood Wrestling: Tiger Tournament
+LOCATION:Gardiner
+DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
+ woodwrestling.app/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:mw-2026-12-16-sanfordbonnyeagle@marshwoodwrestling.app
+DTSTAMP:20261130T135300Z
+DTSTART;TZID=America/New_York:20261216T170000
+DTEND;TZID=America/New_York:20261216T193000
+SUMMARY:Marshwood Wrestling: Sanford / Bonny Eagle
+LOCATION:Bonny Eagle
+DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
+ woodwrestling.app/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:mw-2026-12-18-lowellholidaytournament@marshwoodwrestling.app
+DTSTAMP:20261130T135300Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:Marshwood Wrestling: Lowell Holiday Tournament
+LOCATION:Tsongas Center\, Lowell
+DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
+ woodwrestling.app/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:mw-2027-01-02-swat@marshwoodwrestling.app
+DTSTAMP:20261130T135300Z
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T150000
+SUMMARY:Marshwood Wrestling: SWAT
+LOCATION:Sanford
+DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
+ woodwrestling.app/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:mw-2027-01-06-kennebunkcheverusfalmouth@marshwoodwrestling.app
+DTSTAMP:20261130T135300Z
+DTSTART;TZID=America/New_York:20270106T170000
+DTEND;TZID=America/New_York:20270106T193000
+SUMMARY:Marshwood Wrestling: Kennebunk / Cheverus / Falmouth (home)
+LOCATION:Marshwood
+DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
+ woodwrestling.app/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:mw-2027-01-09-bobwalkerduals@marshwoodwrestling.app
+DTSTAMP:20261130T135300Z
+DTSTART;TZID=America/New_York:20270109T081500
+DTEND;TZID=America/New_York:20270109T141500
+SUMMARY:Marshwood Wrestling: Bob Walker Duals
+LOCATION:Kennebunk
+DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
+ woodwrestling.app/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:mw-2027-01-13-massabesicwolfpack@marshwoodwrestling.app
+DTSTAMP:20261130T135300Z
+DTSTART;TZID=America/New_York:20270113T170000
+DTEND;TZID=America/New_York:20270113T193000
+SUMMARY:Marshwood Wrestling: Massabesic / Wolfpack
+LOCATION:Windham
+DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
+ woodwrestling.app/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:mw-2027-01-16-hofduals@marshwoodwrestling.app
+DTSTAMP:20261130T135300Z
+DTSTART;TZID=America/New_York:20270116T090000
+DTEND;TZID=America/New_York:20270116T150000
+SUMMARY:Marshwood Wrestling: HOF Duals
+LOCATION:Merrimack
+DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
+ woodwrestling.app/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:mw-2027-01-18-skowhegangirlstournament@marshwoodwrestling.app
+DTSTAMP:20261130T135300Z
+DTSTART;TZID=America/New_York:20270118T100000
+DTEND;TZID=America/New_York:20270118T160000
+SUMMARY:Marshwood Wrestling: Skowhegan Girls Tournament
+LOCATION:Skowhegan
+DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
+ woodwrestling.app/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:mw-2027-01-20-nobleyork@marshwoodwrestling.app
+DTSTAMP:20261130T135300Z
+DTSTART;TZID=America/New_York:20270120T170000
+DTEND;TZID=America/New_York:20270120T193000
+SUMMARY:Marshwood Wrestling: Noble / York (home)
+LOCATION:Marshwood
+DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
+ woodwrestling.app/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:mw-2027-01-23-mustangduals@marshwoodwrestling.app
+DTSTAMP:20261130T135300Z
+DTSTART;TZID=America/New_York:20270123T093000
+DTEND;TZID=America/New_York:20270123T153000
+SUMMARY:Marshwood Wrestling: Mustang Duals
+LOCATION:Massabesic
+DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
+ woodwrestling.app/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:mw-2027-01-30-classasouthregional@marshwoodwrestling.app
+DTSTAMP:20261130T135300Z
+DTSTART;TZID=America/New_York:20270130T100000
+DTEND;TZID=America/New_York:20270130T160000
+SUMMARY:Marshwood Wrestling: Class A South Regional
+LOCATION:Massabesic
+DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
+ woodwrestling.app/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:mw-2027-02-06-classastatechampionship@marshwoodwrestling.app
+DTSTAMP:20261130T135300Z
+DTSTART;TZID=America/New_York:20270206T100000
+DTEND;TZID=America/New_York:20270206T160000
+SUMMARY:Marshwood Wrestling: Class A State Championship
+LOCATION:Cross Center\, Bangor
+DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
+ woodwrestling.app/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:mw-2027-02-13-statedualchampionship@marshwoodwrestling.app
+DTSTAMP:20261130T135300Z
+DTSTART;TZID=America/New_York:20270213T100000
+DTEND;TZID=America/New_York:20270213T160000
+SUMMARY:Marshwood Wrestling: State Dual Championship
+LOCATION:Cony High School\, Augusta
+DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
+ woodwrestling.app/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:mw-2027-02-16-girlsstatechampionship@marshwoodwrestling.app
+DTSTAMP:20261130T135300Z
+DTSTART;TZID=America/New_York:20270216T100000
+DTEND;TZID=America/New_York:20270216T160000
+SUMMARY:Marshwood Wrestling: Girls State Championship
+LOCATION:Windham
+DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
+ woodwrestling.app/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:mw-2027-02-19-neqallstatechampionship@marshwoodwrestling.app
+DTSTAMP:20261130T135300Z
+DTSTART;TZID=America/New_York:20270219T100000
+DTEND;TZID=America/New_York:20270219T160000
+SUMMARY:Marshwood Wrestling: NEQ / All-State Championship
+LOCATION:Sanford
+DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
+ woodwrestling.app/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:mw-2027-03-06-newenglandchampionship@marshwoodwrestling.app
+DTSTAMP:20261130T135300Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270308
+SUMMARY:Marshwood Wrestling: New England Championship
+LOCATION:Providence\, RI
+DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
+ woodwrestling.app/#schedule
+END:VEVENT
+END:VCALENDAR

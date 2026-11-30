@@ -1,4 +1,4 @@
-const CACHE = 'mwb-v1';
+const CACHE = 'mwb-v2';
 const CORE = ['./', 'index.html', 'history.json', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
