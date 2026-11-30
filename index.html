@@ -254,6 +254,7 @@ document.getElementById("gf").addEventListener("submit",async function(e){e.prev
 <section id="schedule"><div class="wrap">
 <h2>2026-27 varsity schedule</h2>
 <p class="lede" style="max-width:640px">The Marshwood/Traip varsity season. Home matches are highlighted. Come out and cheer on the Hawks.</p>
+<p id="record" class="lede" hidden style="margin:20px 0 0"></p>
 <p style="margin:20px 0 24px"><a class="btn" href="schedule.ics" download="marshwood-wrestling-2026-27.ics">Add schedule to calendar</a></p>
 <div class="sched">
 <div class="row home"><div class="d">Wed, Dec 2</div><div class="e">Deering / Wells <span class="tag">Home</span></div><div class="w">5:00 PM · Marshwood</div></div>
@@ -337,6 +338,13 @@ bar.querySelector(".wt").innerHTML=html;bar.querySelector(".wl").textContent=lab
 })();
 </script>
 
+<script>
+fetch('record.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){
+var el=document.getElementById('record');if(!el||d.wins==null)return;
+var u=d.updated?new Date(d.updated+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}):'';
+el.innerHTML='<b>'+d.season+' team record: '+d.wins+'-'+d.losses+'</b>'+(u?' <span style="opacity:.7">(updated '+u+')</span>':'');el.hidden=false;
+}).catch(function(){});
+</script>
 <script>
 fetch('history.json').then(function(r){return r.json()}).then(function(d){
 var $=function(i){return document.getElementById(i)};
