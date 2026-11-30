@@ -27,7 +27,8 @@ html{scroll-padding-top:120px}header{position:sticky;top:0;z-index:10;background
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .brand{font:800 22px 'Barlow Condensed';text-transform:uppercase;letter-spacing:.04em;text-decoration:none}
 .brand b{color:var(--gold)}
-nav{display:flex;gap:26px}
+nav{display:flex;gap:20px;align-items:center}
+nav a{white-space:nowrap}
 nav a{text-decoration:none;font-weight:600;font-size:15px;text-transform:uppercase;letter-spacing:.06em}
 nav a:hover{color:var(--gold)}
 .btn{display:inline-block;background:var(--gold);color:var(--ink);font:700 18px 'Barlow Condensed';text-transform:uppercase;letter-spacing:.08em;padding:14px 28px;text-decoration:none;border:2px solid var(--gold);transition:.15s}
@@ -167,13 +168,15 @@ td{padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 }
 @media(max-width:480px){.cards{grid-template-columns:1fr}.card{border-left:0!important;border-top:2px solid var(--ink)}.card:first-child{border-top:0}}
 .grp{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:1.05rem;color:var(--maroon);margin:26px 0 8px;font-weight:700}
+nav a.soc{display:inline-flex;align-items:center}
+@media(max-width:980px){nav a:not(.keep){display:none}}
 </style></head><body>
 <div id="gate"><form autocomplete="off" id="gf"><h1>Marshwood Wrestling Boosters</h1><p>This site is private for now. Enter the password to continue.</p><label class="sr" for="pw" style="position:absolute;left:-9999px">Password</label><input autofocus="" id="pw" placeholder="Password" type="password"/><div class="err" id="ge" role="alert"></div><button class="btn" type="submit">Enter</button></form></div>
 <script>
 document.getElementById("gf").addEventListener("submit",async function(e){e.preventDefault();var v=document.getElementById("pw").value;var b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(v));var h=Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,"0")}).join("");if(h==="c5f584a17a7c7cbd324ac13f135d631eb10882c66a0a434aa14b0c17e7842158"){document.documentElement.classList.remove("locked")}else{document.getElementById("ge").textContent="Incorrect password. Try again."}});
 </script>
 <header><div class="wrap"><a class="brand" href="#top">Marshwood <b>Wrestling</b> Boosters</a>
-<nav><a href="#about">About</a><a href="#board">Board</a><a href="#support">What we fund</a><a href="#history">History</a><a href="#roster">Roster</a><a href="#schedule">Schedule</a><a href="#shop">Shop</a><a href="#sponsor">Sponsor</a><a class="keep" href="#contact">Contact</a></nav></div>
+<nav><a href="#about">About</a><a href="#board">Board</a><a href="#support">What we fund</a><a href="#history">History</a><a href="#roster">Roster</a><a href="#schedule">Schedule</a><a href="#shop">Shop</a><a href="#sponsor">Sponsor</a><a class="keep" href="#contact">Contact</a><a class="keep soc" href="https://www.instagram.com/marshwood.v.wrestling/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a></nav></div>
 <a hidden="" href="#schedule" id="weekbar"><div class="wrap"><span class="wl">This week</span><span class="wt"></span><span class="wm">Full schedule</span></div></a></header>
 <main id="top">
 <div class="hero"><div class="wrap">
@@ -308,10 +311,10 @@ document.getElementById("gf").addEventListener("submit",async function(e){e.prev
 <section class="contact" id="contact"><div class="wrap two">
 <div><h2>Get involved</h2></div>
 <div><p class="lede">Want to join the boosters, sponsor the team, or lend a hand at the next event? Get in touch and we'll point you to the right person.</p>
-<p style="margin-top:24px"><a class="btn" href="mailto:boostersmarshwood@gmail.com?subject=Marshwood%20Wrestling%20Boosters">Email the boosters</a></p></div>
+<p style="margin-top:24px"><a class="btn" href="mailto:boostersmarshwood@gmail.com?subject=Marshwood%20Wrestling%20Boosters">Email the boosters</a> <a class="btn o" href="https://www.instagram.com/marshwood.v.wrestling/" target="_blank" rel="noopener">Follow on Instagram</a></p></div>
 </div></section>
 </main>
-<footer><div class="wrap"><span>© 2026 Marshwood Wrestling Boosters · 260 Dow Hwy, South Berwick, ME 03908</span><span>Go Hawks.</span></div></footer>
+<footer><div class="wrap"><span>© 2026 Marshwood Wrestling Boosters · 260 Dow Hwy, South Berwick, ME 03908</span><span><a href="https://www.instagram.com/marshwood.v.wrestling/" target="_blank" rel="noopener">Instagram @marshwood.v.wrestling</a> &middot; Go Hawks.</span></div></footer>
 <script>
 (function(){
 var E=[["2026-12-02","","Deering / Wells (home)","5:00 PM","Marshwood"],["2026-12-05","","Sullivan Duals","9:30 AM","York"],["2026-12-09","","Fryeburg / Biddeford / Thornton","5:00 PM","Thornton Academy"],["2026-12-12","","Tiger Tournament","9:30 AM","Gardiner"],["2026-12-16","","Sanford / Bonny Eagle","5:00 PM","Bonny Eagle"],["2026-12-18","2026-12-19","Lowell Holiday Tournament","9:00 AM","Tsongas Center, Lowell"],["2027-01-02","","SWAT","9:00 AM","Sanford"],["2027-01-06","","Kennebunk / Cheverus / Falmouth (home)","5:00 PM","Marshwood"],["2027-01-09","","Bob Walker Duals","8:15 AM","Kennebunk"],["2027-01-13","","Massabesic / Wolfpack","5:00 PM","Windham"],["2027-01-16","","HOF Duals","9:00 AM","Merrimack"],["2027-01-18","","Skowhegan Girls Tournament","10:00 AM","Skowhegan"],["2027-01-20","","Noble / York (home)","5:00 PM","Marshwood"],["2027-01-23","","Mustang Duals","9:30 AM","Massabesic"],["2027-01-30","","Class A South Regional","10:00 AM","Massabesic"],["2027-02-06","","Class A State Championship","10:00 AM","Cross Center, Bangor"],["2027-02-13","","State Dual Championship","10:00 AM","Providence, RI"],["2027-02-16","","Girls State Championship","10:00 AM","Windham"],["2027-02-19","","NEQ / All-State Championship","10:00 AM","Sanford"],["2027-03-06","2027-03-07","New England Championship","9:00 AM","Providence, RI"]];
