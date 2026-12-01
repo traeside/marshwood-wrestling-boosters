@@ -3,18 +3,9 @@
 <html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><link rel="manifest" href="manifest.webmanifest"/><meta name="theme-color" content="#4b2582"/><link rel="icon" type="image/png" href="icon-192.png"/><link rel="apple-touch-icon" href="apple-touch-icon.png"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-title" content="Hawks Wrestling"/><meta name="apple-mobile-web-app-status-bar-style" content="black"/>
 <title>Marshwood Wrestling Boosters | South Berwick, Maine</title>
 <meta content="Marshwood Wrestling Boosters support the Marshwood High School wrestling program in South Berwick, Maine." name="description"/>
-<script>document.documentElement.classList.add("locked")</script>
 <link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Barlow:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
 <style>
-html.locked body>header,html.locked body>main,html.locked body>footer{display:none}
-#gate{display:none}html.locked #gate{display:flex;min-height:100vh;align-items:center;justify-content:center;background:var(--maroon);padding:24px}
-#gate form{background:#fff;max-width:420px;width:100%;padding:36px 32px}
-#gate h1{font-size:44px;color:var(--maroon);margin-bottom:10px}
-#gate p{color:var(--mute);margin-bottom:20px}
-#gate input{width:100%;font:inherit;padding:12px 14px;border:2px solid var(--ink);margin-bottom:14px}
-#gate .btn{width:100%;cursor:pointer;background:var(--maroon);border-color:var(--maroon);color:#fff}
-#gate .err{color:#a11;font-size:15px;min-height:22px;margin:-4px 0 8px}
 
 :root{--ink:#1a1326;--paper:#ffffff;--maroon:#4b2582;--maroon-d:#341a5c;--gold:#c9b6f0;--mute:#5b5566;--line:#ddd8e6}
 *{box-sizing:border-box;margin:0}
@@ -181,10 +172,6 @@ td{padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 nav a.soc{display:inline-flex;align-items:center}
 @media(max-width:980px){nav a:not(.keep){display:none}}
 </style></head><body>
-<div id="gate"><form autocomplete="off" id="gf"><h1>Marshwood Wrestling Boosters</h1><p>This site is private for now. Enter the password to continue.</p><label class="sr" for="pw" style="position:absolute;left:-9999px">Password</label><input autofocus="" id="pw" placeholder="Password" type="password"/><div class="err" id="ge" role="alert"></div><button class="btn" type="submit">Enter</button></form></div>
-<script>
-document.getElementById("gf").addEventListener("submit",async function(e){e.preventDefault();var v=document.getElementById("pw").value;var b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(v));var h=Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,"0")}).join("");if(h==="c5f584a17a7c7cbd324ac13f135d631eb10882c66a0a434aa14b0c17e7842158"){document.documentElement.classList.remove("locked")}else{document.getElementById("ge").textContent="Incorrect password. Try again."}});
-</script>
 <header><div class="wrap"><a class="brand" href="#top">Marshwood <b>Wrestling</b> Boosters</a>
 <nav><a href="#about">About</a><a href="#board">Board</a><a href="#support">What we fund</a><a href="#history">History</a><a href="#roster">Roster</a><a href="#schedule">Schedule</a><a href="#shop">Shop</a><a class="keep" href="#sponsor">Sponsor / Contact</a><a class="keep soc" href="https://www.instagram.com/marshwood.v.wrestling/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a></nav></div>
 <a hidden="" href="#schedule" id="weekbar"><div class="wrap"><span class="wl">This week</span><span class="wt"></span><span class="wm">Full schedule</span></div></a></header>
