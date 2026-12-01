@@ -44,6 +44,8 @@ for d1, d2, title, time, loc in E:
     desc = 'Marshwood/Traip varsity wrestling. Schedule: https://marshwoodwrestling.app/#schedule'
     if d2:
         ev += allday(uid, d1, d2, summ, loc, desc); continue
+    if 'TBA' in time:
+        ev += allday(uid, d1, d1, summ, loc, desc); continue
     tm = dt.datetime.strptime(time, '%I:%M %p').time()
     start = dt.datetime.combine(dt.date.fromisoformat(d1), tm)
     big = re.search(r'Tournament|Duals|Championship|Regional|SWAT|Invitational', t)
