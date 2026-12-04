@@ -28,7 +28,7 @@ body{width:auto}
 .sheet{width:8.1in;margin:0 auto 24px;background:#fff}
 .v{position:absolute;left:0;bottom:4px;font:600 16px Barlow,Arial,sans-serif;font-style:normal;text-transform:none;letter-spacing:0;color:#1a1326}
 .stub div{position:relative}
-.no .nv{border-bottom:1.5px solid #4b2582;width:62px;min-height:14px;vertical-align:bottom;text-align:center;color:#1a1326;font-weight:700}
+.no .nv{border-bottom:1.5px solid #4b2582;width:74px;min-height:14px;vertical-align:bottom;text-align:center;color:#1a1326;font-weight:700}
 .panel{max-width:760px;margin:0 auto 20px;padding:18px;background:#f1ebfb;border:1px solid #d9cde7;font:500 15px Barlow,Arial,sans-serif}
 .panel h1{margin:0 0 6px;font:700 28px "Barlow Condensed",Arial,sans-serif;color:#4b2582;text-transform:uppercase}
 .panel label{display:block;margin:12px 0 4px;font-weight:700;color:#4b2582}
@@ -45,6 +45,7 @@ body{width:auto}
 <div><label for="s">Starting number</label><input id="s" type="number" min="1" value="1"></div></div>
 <div id="o" style="display:none"><label for="on">Name to print</label><input id="on" type="text"></div>
 <label style="display:flex;gap:8px;align-items:center;font-weight:600"><input id="num" type="checkbox" checked style="width:auto"> Number the calendars</label>
+<label for="ns">Number style</label><select id="ns"><option value="w">By wrestler initials (CR-01, CR-02)</option><option value="c">One running number (1, 2, 3)</option></select>
 <button id="go">Print</button>
 <p id="sum"></p>
 <p>Choose All wrestlers to print the same number of copies for every wrestler on the roster, numbered one after another. Each calendar prints on its own letter-size page. In the print window, set margins to Default and turn off headers and footers.</p></div>
@@ -52,19 +53,22 @@ body{width:auto}
 <script>
 var SHEET="<div class=\"top\"><div class=\"no\">No. <span class=\"nv\">{{NO}}</span></div><small>MARSHWOOD WRESTLING BOOSTERS</small><h1>Marshwood Wrestling<br>Fundraiser Calendar</h1><h2>January 2027 <span>$10</span></h2><p>31 CHANCES TO WIN</p></div><div class=\"cal\"><div class=\"h\">SUN</div><div class=\"h\">MON</div><div class=\"h\">TUE</div><div class=\"h\">WED</div><div class=\"h\">THU</div><div class=\"h\">FRI</div><div class=\"h\">SAT</div><div class=\"c e\"></div><div class=\"c e\"></div><div class=\"c e\"></div><div class=\"c e\"></div><div class=\"c e\"></div><div class=\"c\"><b>1</b><p>$50 Cash</p><i>Cash prize</i></div><div class=\"c\"><b>2</b><p>Sip $25 Gift Card</p><i>1 of 2</i></div><div class=\"c\"><b>3</b><p>Moe&#x27;s Italian Sandwiches, Berwick $50 Gift Card</p><i>1 of 2</i></div><div class=\"c\"><b>4</b><p>Bagel Caboose $20 Gift Card</p><i></i></div><div class=\"c\"><b>5</b><p>A&amp;B Diner $50 Gift Card</p><i>1 of 2</i></div><div class=\"c\"><b>6</b><p>$75 Cash</p><i>Cash prize</i></div><div class=\"c\"><b>7</b><p>Odd Fellows Tavern $25 Gift Card</p><i></i></div><div class=\"c\"><b>8</b><p>Outlook Group $50 Gift Card</p><i>1 of 2</i></div><div class=\"c\"><b>9</b><p>Aggies $25 Gift Card</p><i></i></div><div class=\"c\"><b>10</b><p>Seacoast Printing $50 Gift Card</p><i></i></div><div class=\"c\"><b>11</b><p>Coastal Fitness Membership $100 Gift Card</p><i></i></div><div class=\"c\"><b>12</b><p>Beach Pea $25 Gift Card</p><i></i></div><div class=\"c\"><b>13</b><p>The Hawks Nest $50 Gift Card</p><i></i></div><div class=\"c\"><b>14</b><p>Hussey Landscape Supplies $100 Gift Certificate</p><i></i></div><div class=\"c\"><b>15</b><p>Fogarty&#x27;s Restaurant $25 Gift Card</p><i></i></div><div class=\"c\"><b>16</b><p>Sip $25 Gift Card</p><i>2 of 2</i></div><div class=\"c\"><b>17</b><p>Southern Maine Threads $50 Gift Card</p><i></i></div><div class=\"c\"><b>18</b><p>Rudders Public House $25 Gift Card</p><i></i></div><div class=\"c\"><b>19</b><p>On the Vine $100 Gift Card</p><i></i></div><div class=\"c\"><b>20</b><p>Outlook Group $50 Gift Card</p><i>2 of 2</i></div><div class=\"c\"><b>21</b><p>Taylor Lobster Co $25 Gift Card</p><i></i></div><div class=\"c\"><b>22</b><p>A&amp;B Diner $50 Gift Card</p><i>2 of 2</i></div><div class=\"c\"><b>23</b><p>Dudley Street Pizza $15 Gift Card</p><i></i></div><div class=\"c\"><b>24</b><p>Moe&#x27;s Italian Sandwiches, Berwick $50 Gift Card</p><i>2 of 2</i></div><div class=\"c\"><b>25</b><p>Roots Salon $25 Gift Card</p><i></i></div><div class=\"c\"><b>26</b><p>South Berwick Pizza $20 Gift Card</p><i></i></div><div class=\"c\"><b>27</b><p>Loco Coco&#x27;s $30 Gift Card</p><i></i></div><div class=\"c\"><b>28</b><p>Punkintown Scoop Shack, 10 Scoopies ($45 value)</p><i></i></div><div class=\"c\"><b>29</b><p>$50 Cash</p><i>Cash prize</i></div><div class=\"c\"><b>30</b><p>Lavigne Auto Detailing $225 Gift Card</p><i></i></div><div class=\"c gp\"><b>31</b><p>43&quot; Vizio Smart TV</p><i>Grand prize</i></div></div><div class=\"note\">Every day is a new draw. Winners announced daily. January 1 is Friday. January 31 is Sunday.</div><div class=\"cut\"></div><div class=\"stubt\">Boosters copy. Keep this stub when the calendar is sold. $10 per calendar.</div><div class=\"stub\"><div class=\"n\">Calendar No.<em class=\"v\">{{NO}}</em></div><div>Sold by (wrestler)<em class=\"v\">{{WR}}</em></div><div>Buyer name</div><div>Buyer phone</div></div><div class=\"ft\">Follow @marshwood.v.wrestling on Instagram. Prizes and schedule subject to change.</div>";
 var names=[];
-var w=document.getElementById('w'),c=document.getElementById('c'),s=document.getElementById('s'),num=document.getElementById('num'),o=document.getElementById('o'),on=document.getElementById('on'),out=document.getElementById('out'),sum=document.getElementById('sum');
+var w=document.getElementById('w'),c=document.getElementById('c'),s=document.getElementById('s'),num=document.getElementById('num'),o=document.getElementById('o'),on=document.getElementById('on'),ns=document.getElementById('ns'),out=document.getElementById('out'),sum=document.getElementById('sum');
 function esc(t){return String(t).replace(/[&<>"]/g,function(m){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]})}
+function pad(x){return x<10?'0'+x:''+x}
+function ini(nm,k){var p=nm.trim().split(/\s+/);return k===3?p[0].slice(0,3).toUpperCase():(p[0].slice(0,k||1)+p[p.length-1][0]).toUpperCase()}
+function code(nm){var ks=[1,2,3];for(var i=0;i<3;i++){var a=ini(nm,ks[i]);if(names.indexOf(nm)<0||names.filter(function(x){return ini(x,ks[i])===a}).length<2)return a}return ini(nm,3)}
 function fill(){w.innerHTML='<option value="*">All wrestlers</option>'+names.map(function(n,i){return '<option value="'+i+'">'+esc(n)+'</option>'}).join('')+'<option value="-">Blank (no name)</option><option value="+">Other name...</option>';render()}
 function render(){
  o.style.display=w.value==='+'?'block':'none';
  var list;
  if(w.value==='*')list=names;else if(w.value==='-')list=[''];else if(w.value==='+')list=[on.value];else list=[names[+w.value]];
- var n=Math.max(1,Math.min(200,+c.value||1)),k=Math.max(1,+s.value||1),h='',cnt=0;
- list.forEach(function(nm){for(var i=0;i<n;i++){h+=SHEET.split('{{NO}}').join(num.checked?k+cnt:'').split('{{WR}}').join(esc(nm)).replace(/^/,'<div class="sheet">')+'</div>';cnt++}});
+ var n=Math.max(1,Math.min(200,+c.value||1)),k=Math.max(1,+s.value||1),h='',cnt=0,byW=ns.value==='w';
+ list.forEach(function(nm){var cd=byW&&nm?code(nm):'';for(var i=0;i<n;i++){var no=!num.checked?'':(cd?cd+'-'+pad(k+i):(byW?pad(k+i):k+cnt));h+=SHEET.split('{{NO}}').join(no).split('{{WR}}').join(esc(nm)).replace(/^/,'<div class="sheet">')+'</div>';cnt++}});
  out.innerHTML=h;
- sum.textContent=cnt+' calendar'+(cnt===1?'':'s')+(num.checked?', numbered '+k+' to '+(k+cnt-1):'')+'.';
+ sum.textContent=cnt+' calendar'+(cnt===1?'':'s')+(num.checked?(byW&&w.value!=='-'?', numbered from '+(list[0]?(code(list[0])+'-'+pad(k)):pad(k))+' for each wrestler':', numbered '+k+' to '+(k+cnt-1)):'')+'.';
 }
-[w,c,s,num,on].forEach(function(e){e.addEventListener('input',render)});
+[w,c,s,num,on,ns].forEach(function(e){e.addEventListener('input',render)});
 document.getElementById('go').onclick=function(){render();window.print()};
 fetch('index.html').then(function(r){return r.text()}).then(function(t){
  var d=new DOMParser().parseFromString(t,'text/html');
