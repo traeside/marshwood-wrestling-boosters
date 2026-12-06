@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mw-2026-12-02-deeringwells@marshwoodwrestling.app
-DTSTAMP:20261206T173652Z
+DTSTAMP:20261206T174352Z
 DTSTART;TZID=America/New_York:20261202T170000
 DTEND;TZID=America/New_York:20261202T193000
 SUMMARY:Marshwood Wrestling: Deering / Wells (home)
@@ -33,7 +33,7 @@ DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
 END:VEVENT
 BEGIN:VEVENT
 UID:mw-2026-12-05-sullivanduals@marshwoodwrestling.app
-DTSTAMP:20261206T173652Z
+DTSTAMP:20261206T174352Z
 DTSTART;TZID=America/New_York:20261205T093000
 DTEND;TZID=America/New_York:20261205T153000
 SUMMARY:Marshwood Wrestling: Sullivan Duals
@@ -43,7 +43,7 @@ DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
 END:VEVENT
 BEGIN:VEVENT
 UID:mw-2026-12-09-fryeburgbiddefordthornton@marshwoodwrestling.app
-DTSTAMP:20261206T173652Z
+DTSTAMP:20261206T174352Z
 DTSTART;TZID=America/New_York:20261209T170000
 DTEND;TZID=America/New_York:20261209T193000
 SUMMARY:Marshwood Wrestling: Fryeburg / Biddeford / Thornton
@@ -53,7 +53,7 @@ DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
 END:VEVENT
 BEGIN:VEVENT
 UID:mw-2026-12-12-tigertournament@marshwoodwrestling.app
-DTSTAMP:20261206T173652Z
+DTSTAMP:20261206T174352Z
 DTSTART;TZID=America/New_York:20261212T093000
 DTEND;TZID=America/New_York:20261212T153000
 SUMMARY:Marshwood Wrestling: Tiger Tournament
@@ -63,7 +63,7 @@ DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
 END:VEVENT
 BEGIN:VEVENT
 UID:mw-2026-12-16-sanfordbonnyeagle@marshwoodwrestling.app
-DTSTAMP:20261206T173652Z
+DTSTAMP:20261206T174352Z
 DTSTART;TZID=America/New_York:20261216T170000
 DTEND;TZID=America/New_York:20261216T193000
 SUMMARY:Marshwood Wrestling: Sanford / Bonny Eagle
@@ -73,7 +73,7 @@ DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
 END:VEVENT
 BEGIN:VEVENT
 UID:mw-2026-12-18-lowellclassic@marshwoodwrestling.app
-DTSTAMP:20261206T173652Z
+DTSTAMP:20261206T174352Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261220
 SUMMARY:Marshwood Wrestling: Lowell Classic
@@ -83,7 +83,7 @@ DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
 END:VEVENT
 BEGIN:VEVENT
 UID:mw-2026-12-19-martyryanatlanticinvitational@marshwoodwrestling.app
-DTSTAMP:20261206T173652Z
+DTSTAMP:20261206T174352Z
 DTSTART;TZID=America/New_York:20261219T090000
 DTEND;TZID=America/New_York:20261219T150000
 SUMMARY:Marshwood Wrestling: Marty Ryan Atlantic Invitational
@@ -93,7 +93,7 @@ DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
 END:VEVENT
 BEGIN:VEVENT
 UID:mw-2026-12-22-scarboroughportland@marshwoodwrestling.app
-DTSTAMP:20261206T173652Z
+DTSTAMP:20261206T174352Z
 DTSTART;TZID=America/New_York:20261222T170000
 DTEND;TZID=America/New_York:20261222T193000
 SUMMARY:Marshwood Wrestling: Scarborough / Portland
@@ -103,7 +103,7 @@ DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
 END:VEVENT
 BEGIN:VEVENT
 UID:mw-2026-12-28-nobleinvitational@marshwoodwrestling.app
-DTSTAMP:20261206T173652Z
+DTSTAMP:20261206T174352Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261230
 SUMMARY:Marshwood Wrestling: Noble Invitational
@@ -113,7 +113,7 @@ DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
 END:VEVENT
 BEGIN:VEVENT
 UID:mw-2027-01-02-spartaninvitational@marshwoodwrestling.app
-DTSTAMP:20261206T173652Z
+DTSTAMP:20261206T174352Z
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T150000
 SUMMARY:Marshwood Wrestling: Spartan Invitational
@@ -123,7 +123,7 @@ DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
 END:VEVENT
 BEGIN:VEVENT
 UID:mw-2027-01-06-kennebunkcheverusfalmouth@marshwoodwrestling.app
-DTSTAMP:20261206T173652Z
+DTSTAMP:20261206T174352Z
 DTSTART;TZID=America/New_York:20270106T170000
 DTEND;TZID=America/New_York:20270106T193000
 SUMMARY:Marshwood Wrestling: Kennebunk / Cheverus / Falmouth (home)
@@ -133,7 +133,7 @@ DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
 END:VEVENT
 BEGIN:VEVENT
 UID:mw-2027-01-09-bobwalkerduals@marshwoodwrestling.app
-DTSTAMP:20261206T173652Z
+DTSTAMP:20261206T174352Z
 DTSTART;TZID=America/New_York:20270109T081500
 DTEND;TZID=America/New_York:20270109T141500
 SUMMARY:Marshwood Wrestling: Bob Walker Duals
@@ -143,7 +143,7 @@ DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
 END:VEVENT
 BEGIN:VEVENT
 UID:mw-2027-01-13-massabesicwolfpack@marshwoodwrestling.app
-DTSTAMP:20261206T173652Z
+DTSTAMP:20261206T174352Z
 DTSTART;TZID=America/New_York:20270113T170000
 DTEND;TZID=America/New_York:20270113T193000
 SUMMARY:Marshwood Wrestling: Massabesic / Wolfpack
@@ -153,7 +153,7 @@ DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
 END:VEVENT
 BEGIN:VEVENT
 UID:mw-2027-01-16-merrimackduals@marshwoodwrestling.app
-DTSTAMP:20261206T173652Z
+DTSTAMP:20261206T174352Z
 DTSTART;TZID=America/New_York:20270116T090000
 DTEND;TZID=America/New_York:20270116T150000
 SUMMARY:Marshwood Wrestling: Merrimack Duals
@@ -163,7 +163,7 @@ DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
 END:VEVENT
 BEGIN:VEVENT
 UID:mw-2027-01-20-nobleyork@marshwoodwrestling.app
-DTSTAMP:20261206T173652Z
+DTSTAMP:20261206T174352Z
 DTSTART;TZID=America/New_York:20270120T170000
 DTEND;TZID=America/New_York:20270120T193000
 SUMMARY:Marshwood Wrestling: Noble / York (home)
@@ -173,7 +173,7 @@ DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
 END:VEVENT
 BEGIN:VEVENT
 UID:mw-2027-01-23-mustangduals@marshwoodwrestling.app
-DTSTAMP:20261206T173652Z
+DTSTAMP:20261206T174352Z
 DTSTART;TZID=America/New_York:20270123T093000
 DTEND;TZID=America/New_York:20270123T153000
 SUMMARY:Marshwood Wrestling: Mustang Duals
@@ -183,7 +183,7 @@ DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
 END:VEVENT
 BEGIN:VEVENT
 UID:mw-2027-01-24-matttrixmemorialtournament@marshwoodwrestling.app
-DTSTAMP:20261206T173652Z
+DTSTAMP:20261206T174352Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Marshwood Wrestling: Matt T. Rix Memorial Tournament
@@ -193,7 +193,7 @@ DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
 END:VEVENT
 BEGIN:VEVENT
 UID:mw-2027-01-30-classaregionals@marshwoodwrestling.app
-DTSTAMP:20261206T173652Z
+DTSTAMP:20261206T174352Z
 DTSTART;TZID=America/New_York:20270130T100000
 DTEND;TZID=America/New_York:20270130T160000
 SUMMARY:Marshwood Wrestling: Class A Regionals
@@ -203,7 +203,7 @@ DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
 END:VEVENT
 BEGIN:VEVENT
 UID:mw-2027-02-06-classastatechampionship@marshwoodwrestling.app
-DTSTAMP:20261206T173652Z
+DTSTAMP:20261206T174352Z
 DTSTART;TZID=America/New_York:20270206T100000
 DTEND;TZID=America/New_York:20270206T160000
 SUMMARY:Marshwood Wrestling: Class A State Championship
@@ -213,7 +213,7 @@ DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
 END:VEVENT
 BEGIN:VEVENT
 UID:mw-2027-02-13-statedualchampionship@marshwoodwrestling.app
-DTSTAMP:20261206T173652Z
+DTSTAMP:20261206T174352Z
 DTSTART;TZID=America/New_York:20270213T100000
 DTEND;TZID=America/New_York:20270213T160000
 SUMMARY:Marshwood Wrestling: State Dual Championship
@@ -223,7 +223,7 @@ DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
 END:VEVENT
 BEGIN:VEVENT
 UID:mw-2027-02-19-newenglandqualifier@marshwoodwrestling.app
-DTSTAMP:20261206T173652Z
+DTSTAMP:20261206T174352Z
 DTSTART;TZID=America/New_York:20270219T100000
 DTEND;TZID=America/New_York:20270219T123000
 SUMMARY:Marshwood Wrestling: New England Qualifier
@@ -233,7 +233,7 @@ DESCRIPTION:Marshwood/Traip varsity wrestling. Schedule: https://marsh
 END:VEVENT
 BEGIN:VEVENT
 UID:mw-2027-03-06-newenglandchampionship@marshwoodwrestling.app
-DTSTAMP:20261206T173652Z
+DTSTAMP:20261206T174352Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270308
 SUMMARY:Marshwood Wrestling: New England Championship

@@ -56,3 +56,23 @@ open('schedule.ics', 'w', newline='').write(cal(ev, 'Marshwood Wrestling 2026-27
 t = allday('mw-2027-01-24-mattrix@marshwoodwrestling.app', '2027-01-24', '2027-01-24', 'Matt T. Rix Memorial Tournament', 'Marshwood High School, 260 Dow Hwy, South Berwick, ME', 'Annual youth wrestling tournament (Pre-K through 8th grade), a co-fundraiser with the Marshwood Little Hawks. Start time and registration: https://events.flowrestling.org/event/8f65d744-91a9-41a7-b4e7-8b23780723b1/summary')
 open('tournament.ics', 'w', newline='').write(cal(t, 'Matt T. Rix Memorial Tournament'))
 print(len(ev) and 'ok', len([x for x in ev if x == 'BEGIN:VEVENT']), 'schedule events')
+
+# Girls varsity schedule. Keep in sync with the Girls varsity schedule section in index.html.
+G = [("2026-12-18", "2026-12-19", "Lowell Holiday Tourney", "9:00 AM", "Tsongas Center, Lowell"),
+     ("2026-12-29", "", "Noble Invitational", "9:00 AM", "Noble High School"),
+     ("2027-01-18", "", "Skowhegan Tourney", "Time TBA", "Skowhegan Area High School"),
+     ("2027-02-16", "", "Girls State Championship", "10:00 AM", "Windham HS"),
+     ("2027-03-06", "2027-03-07", "New England Champs", "10:00 AM", "Providence Career & Technical, Providence, RI")]
+gev = []
+for d1, d2, title, time, loc in G:
+    summ = 'Marshwood Girls Wrestling: ' + title
+    uid = 'mwg-' + d1 + '-' + re.sub(r'\W+', '', title).lower() + '@marshwoodwrestling.app'
+    desc = 'Marshwood girls varsity wrestling. Schedule: https://marshwoodwrestling.app/#girls-schedule'
+    if d2 or 'TBA' in time:
+        gev += allday(uid, d1, d2 or d1, summ, loc, desc); continue
+    start = dt.datetime.combine(dt.date.fromisoformat(d1), dt.datetime.strptime(time, '%I:%M %p').time())
+    end = start + dt.timedelta(hours=6)
+    f = '%Y%m%dT%H%M%S'
+    gev += ['BEGIN:VEVENT', 'UID:' + uid, 'DTSTAMP:' + STAMP, 'DTSTART;TZID=America/New_York:' + start.strftime(f), 'DTEND;TZID=America/New_York:' + end.strftime(f), 'SUMMARY:' + esc(summ), 'LOCATION:' + esc(loc), 'DESCRIPTION:' + esc(desc), 'END:VEVENT']
+open('girls.ics', 'w', newline='').write(cal(gev, 'Marshwood Girls Wrestling 2026-27'))
+print(len([x for x in gev if x == 'BEGIN:VEVENT']), 'girls events')
